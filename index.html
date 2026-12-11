@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ПДД РК — подготовка к экзамену</title>
+<meta name="claude:search" content="Офлайн-приложение для подготовки к теоретическому экзамену по ПДД Республики Казахстан. Модули по темам, карточки со знаками, схемы перекрёстков «Кто проедет первым?», тесты с разбором, тренировочный экзамен на время, раздел ошибок, XP и серия дней. Светлый интерфейс в стиле обучающих приложений вроде Duolingo и Quizlet.">
+<meta name="theme-color" content="#1d3fa6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ПДД РК">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAToUlEQVR4Xu2dDYxc1XWAz7n3vdnZXf90o9qW8QaLQqDYOBIgUCMar01M3QSiSgmLbBxDIjVUES1SGxSkVO3spipSoqStqqKqSX9wHGPXG6FWgiiOHfAuQVRQgoKxiQmE2vWPbEtssb3e3Zl376nOfTPr9Xp/3sy8N/Nm3vkks4t3PfN+vjnv3L9zERKHEPoOahjeYACQKm+34p7vd+eL3ess0mqk4FYL5jaFuoesWQlKrwIyBICY+OEJNUAEqBGsOYlKn7ZkRhXonxN6byjCYxO5sUNn9j80dvmFZ3cgCRIUpqCgDxQMDwaVA1+96dmbLZk70cC9QOZ2AroOlY+oNBBZ4OsEZIDIJHGuQswgagD3BwFRAVkDZEuEgO8D6tdJw/MK9avHDnzu7am37it4MAwWYNDGfDiOBIQuKOhfizD0gLNy+d3PrOikjs8Qma0A9CnUecV/T7bIJ8/fWiA2ma+K+wlKZG4V3H0jcM9djtruiapQ+YAq506CzIQFwJ8i6t3jOPmjsy88eMb9oH+vhqHDFLfYcQqN0FfQlYjc27fnFkT1MJDdrryuFUABWDPB5x2G3/LJt8qtE6qiHKTcfdZK5wHQAxtcOgOodhLZHSeGt7zlXtFF7EF2YiodrYd4hHaftjAiX7Nx500e5Z8gMNuU15WjYJwjMefPfHIscDzvKbQKVM4nAZWv0etksYsIeleAE9889eL2o5cjduhQPdQvV/gJC9as2Zs7v8x+DVE9rnR+qQ0ucjQOACFMsgSB0xICA4ie8hbxE/tDIvvtJefUt44ceaBYcameC1WHaAUFBQAYHLS9G3ZtVuB9B3V+rTUckU2ArsVQz+sLbQwRkUGlPaU7Oc8+bCH46omD2/ZBoaBgkM+8tkZjbUJPSzGu3bCnAOgN8CGQmZSILFRBGLFRd3juH1EwcPzgFqfzdMeqoXqhyzJf+8mdK0nl/k35nZtt6SI3Aio5siBUB/fZIoLyFylbGt+Htvil4y9tP12L1NUJ3feiB8Mbg971O+9Anf9PpfyVtjQWcE5U3RkIwiwQBcrv9qwtnSYz8QcnRra/VnEu6vWKLvQ0mZXO7wPAnjDFEJmFGCEKwhSERq2Z2Fyt1NGEvkpmYJkN8BCfIMQNWc6r2a2qpV54YINz5nKaEUZmJ7MVmYXEQKWdYwA97BynuOygc3EB5o/QBVIwiLb3k0/fqbzuH0+TeeEPgiDUC1mLuoNdG7XB2O+feOmLr1acnOul5xG6oAAG6Lq7dy8PrH4TUS8nMyFphtBYXPqR10TmrKfMx99/YetZgAGcq5967kjbz/8IqRTAD5TuWB42ACVnFhpMmH4E7CC76CZDOTdnZ3ahuRE4hOajfTsHdG7xJumaE5oKoscOsovsJLvpHJ2Fq02vDJz07doEuuMnFBRtOB9DEJoMjyp6OQVm8veOD287MNvAy4wIzXORAXiiEQE8BcSTisK/E4TmQ8hOspvsaHg8V/p5pdD9oHga6IXfLD2u/MU3kpnggRPp0RDSAaJiJ9lNdtRNWWZnp3H5f3iW0xDY3r69N4Dyn7ClcUk1hPSBoJ2byn/CuToE1rlb5rLQR9a6Xg0Fxb9QXn4JUMBLZyTdEFIGIrvJjrKrrtfDuRtS/oZYbFq9fs9vW6XeALJ+OTcRoYU0Eq5lRFVS1t56bGTLL0OX0YYRuu+g4l8waP5QeZ0dPEIjk/OFFIPsKLvKzjq5ncPO6rCVuOITO5flcv4hQLWMF7RKuiGkG15lzpPy7LlisbTuzCvbz/Hxqj4uAgNIuQ7v08rvXg62JLmz0AIgsqvsLLvLDrPLanj5OQKet0H0MNmAc5MWOJnWgq+oNK+TgDOPgFeVP8wOs8vO3lXrd31Mof82QCBlBmLGDU0RgLUEnqfcVyFWCMCzlko3nxzZ9iuXSCtUdymvQ5cbg0JMKEQIDLmvi7p9GJ8IQCt5AsaKaxx2aHbYucz/IaD7wjeRix0XLLElgrFLAfzN138H/uOpe2DJIh8usdRarnN8hNey4jAu6/uHRXnqeQt1x2qyk1LxMwYqMl+8VIKnCnfB1nuvd6/65tEP4P7HDsCHF4rQ1emB4QKrQp0QoepAMpPHJnD0FtVhe9aA0r1kiyJzDFwh81+GMgfGutTj4zd9BH7495tg6eIcXBqXSB0PiM5dpXvZZQVIN3DNsbiK5WWZq2S+L5TZ0wo8HebTInUikHMY6QallLfOVe1yJW2FWplP5goidUIQETvMLivLhcctFweVntJaiSKzSJ0gyGmHAXZZAUFPTKV5M0k1MovUScK7P0AP94qu5G0gZGVK9dQis0idBLySxXAH3koFylsVFtWXlKMa6pFZpI4bROew8lYpIJ6/IVRDHDKL1AlAAU/sl8hcDXHKLFLHjSyArYokZBap40VWdEckSZlF6vgQoSPQCJlF6ngQoRcgHpl5iWb0jVNlRLF2ROh5iE9mvsxuYX3kKTMidW2I0HMQi8xusbECc/rvoPTul8prkkXqJBGhZyE2mdEDc/Z7UHrvTyE49TSUfv1HAFxZjTj9iNb9L5G6OkToGcQu8zuPAGgNmMtBcOK7UHrvEQA3u1GkTgIRehpJyewahFQEzPlgTnHEFqmTQoQuk6jMlfSCSgC+J1IniAjtVr2HC1rdGkBeNjVtpUlkuAFYyZnLaUbYVTcjV+bfE6kTI/NCN1TmCiJ1YmRa6KbILFInSmaFbqrMInViZFLoVMgsUidC5oROlcwidexkSuhUyixSx0pmhE61zElLnaECkZkQuiVkTkjqniUdUAwsqIxI3fZCt5TMsUptXdmxf3lyPYyPB64uNV+LdqethW5JmWOTWrm6enfdtgKeGrjLjYLyaGi7S922Qre0zDFKzSV7uQIqD+lnQeq2FLotZI5Jai6uzpGa56dkQeq2E7qtZI5Jai7nmxWp20rotpRZpK6KthG6rWUWqSPTFkJnQmaROhItL3SmZBapF6Slhc6kzCL1vLSs0JmWWaSek5YUWmSeRt3LudqrS6/lhBaZZ0GknqKlhBaZ50GkdrSM0CJzBETq1hBaZK6CjEud+ggtMtdAhqVOtdAicx1kVOrUCi0yx0AGpU6l0CJzjGRM6tQJLTInQIakTpXQInOCZETq1AgtMjeADEidCqFF5gbS5lI3XWiRuQm0sdRNFVpkbiJtKnXThBaZU0AbSt0UoUXmFNFmUnuNvrTYyA16hGhMk5rxr/8uAJlwk1BYuB7e9LofzKPfeBkWdfnuXpPbObdxNFRorhXIBU/GLpXgHwd+t8bdpmy03aaE6phNagcLWb3UXxn4GXR3+W4n3EY63bCUgy8Jnxif4L8+2Ve7zAAQnP5bKP0q3KF11q3ThNqYnn68+xCAGQtvWuRtnC8v5+J7XJF54Y9DfDRMaD4rLuna2eHBuht7ymdQy6kS0Ngv3BMRFB9+Yx9pmQAB6OIbQDQZKTpfSXhP+R7zveZ7XtNtrpGGCe2is6dg9PwkfPrLP4Y3j34wtTF7ZFx9YwT/hqfB630EYLIEgH7kfy4sAHoApQDUkjvAX/czQO8jZRmjBZ7AkLunfG/5HvO95nvelikHw5/WrrwHF8ZKcP9jB2qQGsFJTRb83/on0Ku+DFBiqRvaFGhPKjIvvQP8NfsA9dJyOle9zHxv+R7zvXYRuoE0LEJXMCx1pwcfXijWKbVxrXF9DUsdbkss1MhMmb0eFzSirtCbHplZZr63fI/5XjeahgvNcBHu+qVWrmtJpK6TuWR2XXYLM6fMpvEyM9GOOgFE6hTQZjI3VWiJ1E2mDWVuutAidZNoU5lTIbRI3WDaWObUCC1SN4g2lzlVQovUCZMBmVMntEidEBmROZVCi9QxkyGZUyu0SB0TGZM51UKL1HWSQZlTL7RIXSMZlbklhBapqyTDMreM0CJ1RDIuc0sJLVIvgMjcekKL1HMgMk/RtOmj9SBTT6chMl9BSwotkbqMyHwVLSt05qUWmWelpYXOrNQi85y0vNCZk1pknpe2EDozUovMC9I2Qre91CJzJNpK6LaVWmSOTNsJPZ/UpYCLp0SBKzSlpO6HyFwVbSn0XFL7HlfHjFoAJQVSi8xV07ZCzyb1cwePV1kgsolSi8w10dZCT0md92DsUgBfePwg7H7+vbLUKU4/ROaayUSFQy4a6PsKlno+PDr4sispvfW+691uArydwsJcGandB+XU9wB8D1yR8DgRmesiyt1sC7isKwK6vT94D5Ddz3GkDivOR6MB6YfIXDeZEZqxRG4HrlRKLTLHQqaETq3UInNsZE7o1EktMsdKJoVOjdQic+xkVuimSy0yJ0KmhW6a1CJzYmRe6IZLLTInighdpiFdeiJz4mRipDAqM6VmYhtRZHhTy8o+gJWt01p0t6m0IkLPIDGpEUTmBiBCz0LsUttxsGO/gNzanwDo3wg3tZTInAgi9BzEJjUQ+B/bAWAvAahF4XbDInNiiNDzEIvUDs43WGZeXBCtHZ62HVpbBRF6AeqXmqmskqltI/ipvbMjr7bJLiJ0BOqXOprIjETm+oj2/BNi6KdeGJG5fkToKqh/8GVuROZ44LX6UZdBC7EsErgakTkuiBSgFz3BExxxRmqROUbQQwU2OImouSUukboK4pBaZI4LIuewDU4qAjgNTmgUoaukHqlF5jhBYofZZQUIo67jX6iJWqQWmZOAV+XDqFKoX0elOeOQCF0j1UgtMicAEbHD7LKyNjhEZAAQJUzXQRSpReaEQER2mF32gPBdsiUTeZKBMCfzjSjy89DTCG8e/QDuf+yADGfHCzqHCd9Vk2r0CFhzAlUOpaejfq6K1K6WnhKZE4PTjRyyw+yyOjf8xxcJ8b9R+TyHJmpdLGEepkv9lcLL8Oz+/4Ff/vr/4PN/sl8ic9wQWHaXHWaX3eQkBHwOAD4fzgqTVDoOKlJ3d3nwZ0/+F+TzGs5fLAFXQpVZc3ES9mWUHQ5n21myL0MwaQCVzO2IEZaa82b+enGsBJ0ss5XOpFhBpWwwaZzDriHYv1efHHnnPYDSCOo8p9HcQBRigjtD+ZmnWWyROV6IjHMWSiPO4f69WvWdXYYAgxYQd6DieR0SQeKGr6j08icBgXMWcQc7zC6zwC5pXvGJnctyOf8QoFoWFvGWfmkhzRC5OidkzxWLpXVnXtl+Lkw5eBy876A+88pDZwnMD5TXiUAgaYeQbggMu8rOsrvsMLscNgKHN1iO1Jr0P9tgfLLcOJTcQ0grnGsodpWddVmGc3hqCTJa6B9Sx0a2vo1U+nfldytpHAqphciwo+wqO8vuAjt8xXD3msPEplvI/ZUNJs4DerKaRUghLndW7Ci76qKzczfkylGUftIwhOaj63d9XeUW/7UtXggAOfMWhJRAFKjcYs8WL/z5/45se7Li7OxCs+39Q2rNYdAXlpUOocrfSGaCu/RkwEVoPkQWdV6RnXhn8Tl/3ZG1YGCon0tRTUXoGaKGPzhy5IEiAjwK6IYFpHEopARemULcz/woO1pOMq7w8+rIO/SAgb4XvePD2w6QGf+Gyi3WHOZTckZCVglTDc1OspvsqHN1BnPPRCrn073rn9mv/a5NtjQm+bTQHFhmv9szpUsHTow8eM/MvHk6c+fGQwOu18P34AvWTJ5F3eEB2as+EYKQKGQNu8cOsouunefcnJ15GnuDFgqA77/w4Bky458FoFHUHRrIypxpoTGQtc45oFF2kF1kJ93co+qFBoBBHnDZq0+89MVXrZnYDAAstRKphcQJZeaAO8rusYPsonNyHqLN5ucEfHhj0Lt+5x1K5/cBQA8ZN3+aC3oIQryEaQa7Fco8sv21ioMLvVG0/uXhjQG/IL/w5Uidl94PIX6IAmS3apCZiSY0M0NqAjrNLU/p0hNio9ybwW5VG5krRBe6IjXn1CPbX8Ng4nYbTO7jYUi3cQjxTjiCUAOhO9YNaQeT+9gtl2ZwzsyBtAqi5dAz4Tcqd2pfu2FPAdAb4F8hMxkAAs9Lre11hYxBxPOaXZewEygYOH5wy6D7fppj1VCHeAUFBe4JGbS9G3ZtVuB9B3V+rTXjnNMHGJY0reP1hTaGiNcDKu0p3QlkJg5bCL564uC2fVAoKHBKz901Nx/1C9dX8GB4MFizZm/u/DL7NUT1uNL5pTa4yAvpJGIL0wgjMs/gVN4isGbiQyL77SXn1Lfc3IyyS/VcsvqFnvF4uGbjzps8yj9BYLYprytHAUdsLjXG1SHdrL143lNoFSjMkXmRia/R6wQbXCoi6F0BTnzz1Ivbj9aTYswkTrkQ+gqaozW/SW/fnlsQ1cNAdrvyulbwwltrJi6XSQiLQ1bXKBVaBe4kKFeAQa241AB6LPIZQLWTyO44MbzlLXcyYVTmKRVzDmdXQ5xClyko6F+LlUbj8rufWdFJHZ8hMlsB6FM8n5V/kWyRIzd/Wz55xPBoeHagNCpbg/L0YqciryQJgxSX5kKVc6fg5tMD/hRR7x7HyR+d5eHrqac6rzSpLVeeiwSEniZ2H6hKxGZWb3r2ZkvmTjRwL5C5nYCuQ+UjDziGTyWeD2VkOWOL4Nr97g+XxuAZEYaDFCHg+4D6ddLwvEL96rEDn3t76pRcROYaivGKXCFBoSsQuiXmwxs4j556rKy45/vd+WL3Oou0Gim41YK5TaHuIWtWgtKrgHjbVInU6YSjMZeCMidR6dOWzKgC/XNC7w1FeGwiN3bozP6Hxi4f++wOJMH/Ay68mlzCy93dAAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+/*
+VOICE: дружелюбный тренер — тёплый, понятный, без казёнщины.
+IDEA: учебная тетрадь водителя + дорожные знаки как наклейки-награды.
+PICTURE: настоящие знаки и схемы перекрёстков сверху — главные герои каждого экрана.
+COLOUR and TYPE: молочный фон, глубокий синий, бирюза, мягкий зелёный; системный округлый шрифт, крупные заголовки.
+LAYOUT: одна колонка под iPhone, нижняя панель вкладок, карточки со скруглением 20px.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f2,#0f1626);--card:light-dark(#ffffff,#18223a);--ink:light-dark(#14213d,#eef2fb);--mute:light-dark(#5d6782,#a3aec8);
+--line:light-dark(#e8e2d6,#2a3654);--blue:light-dark(#1d3fa6,#7aa2ff);--blue2:light-dark(#e8eeff,#1f2e57);--teal:light-dark(#0f9e9a,#3fd0c9);--teal2:light-dark(#dff5f3,#143c42);
+--green:light-dark(#2f9e5b,#4fd08a);--green2:light-dark(#e3f6ea,#14382a);--red:light-dark(#d93a43,#ff7b82);--red2:light-dark(#fde8e9,#3d1b22);--amber:light-dark(#e88a00,#ffb547);--amber2:light-dark(#fff2dc,#3a2a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.5 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,7vw,40px);font-weight:800;letter-spacing:-.01em}
+h2{font-size:24px;font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:.5em 0}
+.wrap{max-width:720px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 18px 24px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.back{width:44px;height:44px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:22px;flex:none}
+.top h2{flex:1}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:12px 0}
+.muted{color:var(--mute)}.small{font-size:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 18px;border-radius:16px;font-weight:700;background:var(--blue);color:#fff;width:100%;box-shadow:0 4px 0 color-mix(in srgb,var(--blue) 60%,#000);transition:transform .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--blue) 60%,#000)}
+.btn.teal{background:var(--teal);box-shadow:0 4px 0 color-mix(in srgb,var(--teal) 60%,#000)}
+.btn.green{background:var(--green);box-shadow:0 4px 0 color-mix(in srgb,var(--green) 60%,#000)}
+.btn.ghost{background:var(--card);color:var(--ink);border:2px solid var(--line);box-shadow:0 3px 0 var(--line)}
+.btn.red{background:var(--red);box-shadow:0 4px 0 color-mix(in srgb,var(--red) 60%,#000)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+/* нижняя панель */
+.nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:20}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:600;color:var(--mute);padding:6px 0;border-radius:12px;min-height:52px}
+.nav button svg{width:26px;height:26px}
+.nav button.on{color:var(--blue);background:var(--blue2)}
+/* главная */
+.hero{background:linear-gradient(160deg,var(--blue),color-mix(in srgb,var(--teal) 70%,var(--blue)));color:#fff;border-radius:26px;padding:22px;position:relative;overflow:hidden}
+.hero .signs{position:absolute;right:-18px;top:-10px;display:flex;gap:4px;opacity:.95;transform:rotate(8deg)}
+.hero .signs .sg{width:64px;height:64px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.hero h1{max-width:70%}
+.lvl{display:flex;align-items:center;gap:12px;margin-top:16px}
+.lvl .badge{background:rgba(255,255,255,.18);border-radius:14px;padding:6px 12px;font-weight:700;font-size:15px}
+.bar{height:12px;background:color-mix(in srgb,var(--line) 80%,transparent);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .5s}
+.hero .bar{background:rgba(255,255,255,.25)}.hero .bar>i{background:#9ff0c4}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;text-align:center}
+.stat b{display:block;font-size:24px;font-weight:800}
+.stat span{font-size:13px;color:var(--mute)}
+.stat.streak b{color:var(--amber)}.stat.xp b{color:var(--blue)}.stat.pct b{color:var(--green)}
+.ring{width:84px;height:84px;flex:none}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;text-align:left;min-height:118px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;box-shadow:0 3px 0 var(--line)}
+.tile .sg{width:44px;height:44px}
+.tile b{font-size:17px}.tile span{font-size:13px;color:var(--mute)}
+.tile.big{grid-column:1/-1;flex-direction:row;align-items:center;min-height:auto;background:var(--teal2);border-color:transparent}
+/* темы */
+.topic{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 14px;margin:10px 0;box-shadow:0 3px 0 var(--line)}
+.topic .ic{width:54px;height:54px;flex:none;display:grid;place-items:center;background:var(--bg);border-radius:16px}
+.topic .ic .sg{width:42px;height:42px}
+.topic .tx{flex:1}.topic .tx b{display:block;font-size:16px;line-height:1.25}
+.topic .tx .bar{height:8px;margin-top:8px}
+.pct{font-weight:800;color:var(--green);font-size:15px;flex:none}
+.sec{margin:18px 0}
+.sec h3{margin-bottom:6px}
+.sec ul,.sec ol{padding-left:22px;margin:.4em 0}.sec li{margin:.3em 0}
+.tip{background:var(--amber2);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:16px}
+.norm{border:2px solid var(--teal);background:var(--teal2);border-radius:16px;padding:12px 14px;margin:10px 0}
+.normh{font-size:13px;font-weight:800;color:var(--teal);margin-bottom:4px}
+.chk{display:inline-block;font-size:12px;font-weight:700;color:var(--amber);background:var(--amber2);border-radius:8px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+.src{display:inline-block;font-size:12px;font-weight:700;color:var(--teal);background:var(--teal2);border-radius:8px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+.cap{font-size:15px;color:var(--mute);margin-top:6px}
+.spd{width:100%;border-collapse:collapse;font-size:15px}.spd th,.spd td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}.spd th:first-child,.spd td:first-child{text-align:left}
+.spd td:not(:first-child){font-weight:800;font-size:18px;white-space:nowrap}
+@media(max-width:600px){.spd thead{display:none}.spd tr{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:8px 0;border-bottom:1px solid var(--line)}.spd td{border:0;text-align:center;padding:2px}.spd td:first-child{grid-column:1/-1;text-align:left;font-size:14px}.spd td:nth-child(2)::before{content:"магистраль";display:block;font-size:11px;font-weight:600;color:var(--mute)}.spd td:nth-child(3)::before{content:"разд. полоса";display:block;font-size:11px;font-weight:600;color:var(--mute)}.spd td:nth-child(4)::before{content:"остальные";display:block;font-size:11px;font-weight:600;color:var(--mute)}}
+.shapes{display:grid;gap:8px}.shapes>div{display:flex;align-items:center;gap:12px;font-size:16px}.shapes span{flex:none}.shapes .sg{width:46px;height:46px}
+.mkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.mkgrid figure,.tlrow figure,.regrow figure{margin:0;font-size:14px}.mkgrid .sg{width:100%;height:auto;border-radius:10px}
+.tlrow,.regrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;text-align:center}
+.tl{width:56px;height:68px;display:block;margin:0 auto 4px}.reg{width:100%;max-width:150px;height:auto}
+.scene{width:100%;height:auto;max-width:420px;display:block;margin:8px auto;border-radius:16px}
+/* карточки */
+.deck{display:flex;flex-direction:column;align-items:center}
+.flip{width:100%;max-width:400px;aspect-ratio:3/4;perspective:1200px;margin:8px auto}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px;display:flex;flex-direction:column;box-shadow:0 8px 0 var(--line)}
+.face.front{align-items:center;justify-content:center;text-align:center;gap:14px}
+.face.front .sg{width:min(70%,240px);height:auto}.face.front .mk{width:100%;border-radius:14px}.face.front .tl{width:90px;height:110px}.face.front .reg{max-width:220px}
+.face.front .term{font-size:28px;font-weight:800}
+.face.rear{transform:rotateY(180deg);overflow:auto;gap:8px;font-size:16px}
+.face.rear h3{font-size:21px}
+.face.rear dt{font-size:12.5px;font-weight:800;color:var(--teal);margin-top:6px}.face.rear dd{margin:0}
+.face.rear .mist{background:var(--red2);border-radius:12px;padding:8px 10px}
+.face.rear .mist dt{color:var(--red)}
+.hint{font-size:14px;color:var(--mute)}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:6px 12px;font-size:14px;font-weight:700;background:var(--blue2);color:var(--blue)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scroll-snap-type:x mandatory}.chips button{flex:none;scroll-snap-align:start;min-height:40px}
+.chips button.on{background:var(--blue);color:#fff}
+/* тесты */
+.qhead{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.qhead .bar{flex:1}
+.timer{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.qimg{background:var(--bg);border-radius:18px;padding:10px;display:flex;justify-content:center;margin:10px 0}
+.qimg .sg{width:150px;height:150px}.qimg .sg.wide{width:220px;height:140px}.qimg .mk{width:100%;max-width:360px;height:auto}.qimg .tl{width:70px;height:84px}.qimg .reg{max-width:170px}
+.qtext{font-size:20px;font-weight:700;line-height:1.3}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opt{text-align:left;padding:14px 16px;border-radius:16px;background:var(--card);border:2px solid var(--line);box-shadow:0 3px 0 var(--line);font-weight:600;min-height:54px;display:flex;gap:12px;align-items:flex-start}
+.opt .k{flex:none;width:28px;height:28px;border-radius:9px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:800;color:var(--mute)}
+.opt.sel{border-color:var(--blue);background:var(--blue2)}.opt.sel .k{border-color:var(--blue);color:var(--blue)}
+.opt.ok{border-color:var(--green);background:var(--green2)}.opt.ok .k{background:var(--green);border-color:var(--green);color:#fff}
+.opt.bad{border-color:var(--red);background:var(--red2)}.opt.bad .k{background:var(--red);border-color:var(--red);color:#fff}
+.opt .why{display:block;font-weight:500;font-size:14px;color:var(--mute);margin-top:3px}
+.fb{border-radius:18px;padding:14px 16px;margin:10px 0;animation:pop .35s}
+.fb.ok{background:var(--green2)}.fb.bad{background:var(--red2)}
+.fb b.t{font-size:19px}.fb.ok b.t{color:var(--green)}.fb.bad b.t{color:var(--red)}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.mtag{font-size:12px;font-weight:700;color:var(--mute)}
+.sticky{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));padding:10px 0 0;background:linear-gradient(transparent,var(--bg) 30%)}
+.result{text-align:center}
+.result .big{font-size:56px;font-weight:900;line-height:1}
+.pass{color:var(--green)}.fail{color:var(--red)}
+.ach{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ach>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;text-align:center;font-size:14px}
+.ach>div .sg{width:46px;height:46px}
+.ach>div.off{opacity:.38;filter:grayscale(1)}
+.ach>div b{display:block;font-size:15px;margin-top:4px}
+.weak{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.weak b{flex:1;font-size:15px}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font-weight:700;z-index:50;animation:pop .3s;max-width:92vw;text-align:center}
+.xpfly{position:fixed;font-weight:900;color:var(--green);font-size:22px;pointer-events:none;z-index:60;animation:fly .9s forwards}
+@keyframes fly{to{transform:translateY(-60px);opacity:0}}
+.conf{position:fixed;width:9px;height:14px;border-radius:2px;pointer-events:none;z-index:60;animation:conf 1s ease-out forwards}
+@keyframes conf{to{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}
+input[type=range]{width:100%}
+.seg{display:flex;background:var(--bg);border-radius:14px;padding:4px;gap:4px}.seg button{flex:1;min-height:44px;border-radius:11px;font-weight:700;font-size:15px}.seg button.on{background:var(--card);box-shadow:0 2px 0 var(--line)}
+.empty{text-align:center;padding:30px 10px;color:var(--mute)}
+.empty .sg{width:90px;height:90px;opacity:.9}
+details.card summary{font-weight:700;cursor:pointer;min-height:28px}
+.mistake .qimg .sg{width:90px;height:90px}
+.offline{font-size:13px;font-weight:700;border-radius:10px;padding:4px 10px;background:var(--green2);color:var(--green)}
+.result .sg{width:110px;height:110px}
+
+</style>
+</head>
+<body>
+<main id="app"><div class="wrap"><h1>ПДД РК</h1><p>Загрузка…</p></div></main>
+<nav id="nav" class="nav" aria-label="Разделы"></nav>
+<script>
+/* ===== Графика: дорожные знаки, разметка, регулировщик, схемы перекрёстков (всё SVG, без внешних ресурсов) ===== */
+const G = (() => {
+  const R = '#d62828', B = '#1f5fbf', K = '#1b1b1b', Y = '#f7c600', W = '#ffffff';
+  const svg = (inner, vb = '0 0 100 100', cls = 'sg') => `<svg class="${cls}" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${inner}</svg>`;
+
+  // --- базовые формы
+  const tri = c => svg(`<polygon points="50,7 95,87 5,87" fill="${W}" stroke="${R}" stroke-width="8" stroke-linejoin="round"/>${c}`);
+  const invTri = c => svg(`<polygon points="5,13 95,13 50,93" fill="${W}" stroke="${R}" stroke-width="8" stroke-linejoin="round"/>${c || ''}`);
+  const ring = (c, bg = W) => svg(`<circle cx="50" cy="50" r="43" fill="${bg}" stroke="${R}" stroke-width="9"/>${c}`);
+  const blueC = c => svg(`<circle cx="50" cy="50" r="46" fill="${B}" stroke="${W}" stroke-width="2"/>${c}`);
+  const sq = (c, bg = B) => svg(`<rect x="5" y="5" width="90" height="90" rx="8" fill="${bg}" stroke="${W}" stroke-width="2"/>${c}`);
+  const rect = (c, bg = B, vb = '0 0 160 100') => svg(`<rect x="4" y="4" width="152" height="92" rx="8" fill="${bg}" stroke="#333" stroke-width="2"/>${c}`, vb);
+  const slash = (col = R) => `<line x1="22" y1="78" x2="78" y2="22" stroke="${col}" stroke-width="9" stroke-linecap="round"/>`;
+
+  // --- пиктограммы
+  const arrowUp = (col = K, x = 50, s = 1) => `<g transform="translate(${x} 50) scale(${s})"><path d="M0,-32 L18,-10 L7,-10 L7,30 L-7,30 L-7,-10 L-18,-10 Z" fill="${col}"/></g>`;
+  const arrowTurn = (dir, col = K) => dir === 'left'
+    ? `<path d="M62,82 L62,48 Q62,36 50,36 L38,36 L38,24 L18,42 L38,60 L38,48 L50,48 Q50,48 50,48 L50,82 Z" fill="${col}"/>`
+    : `<path d="M38,82 L38,48 Q38,36 50,36 L62,36 L62,24 L82,42 L62,60 L62,48 L50,48 L50,82 Z" fill="${col}"/>`;
+  const uturn = col => `<path d="M60,84 L60,44 Q60,26 44,26 Q28,26 28,44 L28,56 L18,56 L33,74 L48,56 L38,56 L38,44 Q38,36 44,36 Q50,36 50,44 L50,84 Z" fill="${col}"/>`;
+  const car = (x, y, col = K, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-13" y="-8" width="26" height="12" rx="3" fill="${col}"/><path d="M-8,-8 L-5,-15 L5,-15 L8,-8 Z" fill="${col}"/><circle cx="-7" cy="5" r="3.5" fill="${col}" stroke="#fff" stroke-width="1.2"/><circle cx="7" cy="5" r="3.5" fill="${col}" stroke="#fff" stroke-width="1.2"/></g>`;
+  const person = (x, y, s = 1, col = K) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${col}" stroke="${col}"><circle cx="0" cy="-18" r="5" stroke="none"/><path d="M0,-12 L-2,4 M-2,4 L-9,18 M-2,4 L6,18 M0,-9 L-9,-1 M0,-9 L9,-3" stroke-width="4" stroke-linecap="round" fill="none"/></g>`;
+  const train = `<g fill="${K}"><rect x="28" y="48" width="38" height="20" rx="2"/><rect x="56" y="38" width="14" height="30"/><rect x="34" y="40" width="8" height="10"/><circle cx="36" cy="72" r="5"/><circle cx="50" cy="72" r="5"/><circle cx="63" cy="72" r="5"/></g>`;
+  const fence = `<g fill="${K}"><rect x="22" y="44" width="56" height="7"/><rect x="22" y="58" width="56" height="7"/><rect x="26" y="40" width="7" height="34"/><rect x="47" y="40" width="7" height="34"/><rect x="67" y="40" width="7" height="34"/></g>`;
+  const tram = `<g fill="${K}"><rect x="30" y="38" width="40" height="32" rx="5"/><rect x="35" y="43" width="12" height="10" fill="#fff"/><rect x="53" y="43" width="12" height="10" fill="#fff"/><line x1="50" y1="38" x2="50" y2="28" stroke="${K}" stroke-width="3"/><line x1="40" y1="28" x2="60" y2="28" stroke="${K}" stroke-width="3"/><circle cx="38" cy="74" r="4"/><circle cx="62" cy="74" r="4"/></g>`;
+  const tlight = `<rect x="40" y="34" width="20" height="46" rx="5" fill="${K}"/><circle cx="50" cy="44" r="5" fill="${R}"/><circle cx="50" cy="57" r="5" fill="${Y}"/><circle cx="50" cy="70" r="5" fill="#1a9b4b"/>`;
+  const num = (n, col = K, size = 34, y = 62) => `<text x="50" y="${y}" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="${size}" text-anchor="middle" fill="${col}">${n}</text>`;
+  const roundArrows = col => `<g fill="none" stroke="${col}" stroke-width="7"><path d="M50,24 A26,26 0 0 1 74,58"/><path d="M68,70 A26,26 0 0 1 28,64"/><path d="M26,50 A26,26 0 0 1 40,26"/></g><g fill="${col}"><polygon points="80,52 68,58 76,66"/><polygon points="24,70 30,58 18,58"/><polygon points="44,18 46,32 34,24"/></g>`;
+
+  const SIGNS = {
+    // Предупреждающие
+    w_rail_gate: { name: 'Железнодорожный переезд со шлагбаумом', g: 'warn', svg: () => tri(`<g transform="translate(0 6)">${fence}</g>`) },
+    w_rail_nogate: { name: 'Железнодорожный переезд без шлагбаума', g: 'warn', svg: () => tri(train) },
+    w_rail_plates: { name: 'Таблички перед переездом (3–2–1 полосы)', g: 'warn', svg: () => svg(`${[0, 1, 2].map(i => `<g transform="translate(${8 + i * 50} 0)"><rect x="0" y="6" width="38" height="88" fill="#fff" stroke="#999"/>${Array.from({ length: 3 - i }, (_, k) => `<polygon points="0,${70 - k * 22} 38,${50 - k * 22} 38,${62 - k * 22} 0,${82 - k * 22}" fill="${R}"/>`).join('')}</g>`).join('')}`, '0 0 160 100') },
+    w_tram: { name: 'Пересечение с трамвайной линией', g: 'warn', svg: () => tri(`<g transform="translate(0 6) scale(1)">${tram}</g>`) },
+    w_equal: { name: 'Пересечение равнозначных дорог', g: 'warn', svg: () => tri(`<g stroke="${K}" stroke-width="9" stroke-linecap="square"><line x1="34" y1="44" x2="66" y2="76"/><line x1="66" y1="44" x2="34" y2="76"/></g>`) },
+    w_minor: { name: 'Пересечение со второстепенной дорогой', g: 'warn', svg: () => tri(`<rect x="45" y="32" width="10" height="48" fill="${K}"/><rect x="27" y="56" width="46" height="5" fill="${K}"/>`) },
+    w_round: { name: 'Пересечение с круговым движением', g: 'warn', svg: () => tri(`<g transform="translate(25 33) scale(.5)">${roundArrows(K)}</g>`) },
+    w_light: { name: 'Светофорное регулирование', g: 'warn', svg: () => tri(`<g transform="translate(5 14) scale(.9)">${tlight}</g>`) },
+    w_turn: { name: 'Опасный поворот', g: 'warn', svg: () => tri(`<path d="M42,80 L42,56 Q42,46 52,46 L58,46 L58,38 L72,51 L58,64 L58,56 L52,56 L52,80 Z" fill="${K}"/>`) },
+    w_descent: { name: 'Крутой спуск', g: 'warn', svg: () => tri(`<polygon points="22,78 78,78 22,48" fill="${K}"/><text x="58" y="62" font-family="Arial" font-weight="700" font-size="15" fill="${K}">10%</text>`) },
+    w_slippery: { name: 'Скользкая дорога', g: 'warn', svg: () => tri(`${car(50, 52, K, 1.05)}<path d="M34,76 q6,-8 12,0 t12,0 M56,72 q5,-7 10,0" stroke="${K}" stroke-width="3.5" fill="none"/>`) },
+    w_narrow: { name: 'Сужение дороги', g: 'warn', svg: () => tri(`<path d="M36,80 L42,58 L42,40 M64,80 L58,58 L58,40" stroke="${K}" stroke-width="6" fill="none"/>`) },
+    w_bump: { name: 'Неровная дорога', g: 'warn', svg: () => tri(`<path d="M20,76 L28,76 Q36,58 44,76 Q52,58 60,76 L80,76" stroke="${K}" stroke-width="6" fill="none"/>`) },
+    w_ped: { name: 'Пешеходный переход (предупреждающий)', g: 'warn', svg: () => tri(`${person(50, 60, 1)}<g fill="${K}"><rect x="26" y="78" width="8" height="4"/><rect x="40" y="78" width="8" height="4"/><rect x="54" y="78" width="8" height="4"/><rect x="68" y="78" width="8" height="4"/></g>`) },
+    w_kids: { name: 'Дети', g: 'warn', svg: () => tri(`${person(42, 62, .95)}${person(60, 66, .7)}`) },
+    w_works: { name: 'Дорожные работы', g: 'warn', svg: () => tri(`${person(44, 62, .9)}<path d="M54,74 L66,50" stroke="${K}" stroke-width="4"/><path d="M28,80 Q40,70 58,80 Z" fill="${K}"/>`) },
+    w_other: { name: 'Прочие опасности', g: 'warn', svg: () => tri(`<rect x="45" y="36" width="10" height="28" rx="3" fill="${K}"/><circle cx="50" cy="74" r="5.5" fill="${K}"/>`) },
+    // Приоритета
+    p_main: { name: 'Главная дорога', g: 'prior', svg: () => svg(`<rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)" fill="${W}" stroke="#555" stroke-width="2"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)" fill="${Y}"/>`) },
+    p_main_end: { name: 'Конец главной дороги', g: 'prior', svg: () => svg(`<rect x="18" y="18" width="64" height="64" transform="rotate(45 50 50)" fill="${W}" stroke="#555" stroke-width="2"/><rect x="28" y="28" width="44" height="44" transform="rotate(45 50 50)" fill="${Y}"/><g stroke="#333" stroke-width="2.5"><line x1="30" y1="76" x2="76" y2="30"/><line x1="25" y1="70" x2="70" y2="25"/><line x1="36" y1="80" x2="80" y2="36"/></g>`) },
+    p_yield: { name: 'Уступите дорогу', g: 'prior', svg: () => invTri('') },
+    p_stop: { name: 'Движение без остановки запрещено (STOP)', g: 'prior', svg: () => svg(`<polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="${R}" stroke="${W}" stroke-width="3"/><text x="50" y="61" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="${W}">STOP</text>`) },
+    p_oncoming: { name: 'Преимущество встречного движения', g: 'prior', svg: () => ring(`<g transform="translate(-14 0) rotate(180 50 50) scale(1)">${arrowUp(K, 50, .75)}</g>${arrowUp(R, 64, .75)}`) },
+    p_over_oncoming: { name: 'Преимущество перед встречным движением', g: 'prior', svg: () => sq(`${arrowUp(W, 62, .75)}<g transform="rotate(180 50 50)">${arrowUp(R, 62, .75)}</g>`) },
+    // Запрещающие
+    x_noentry: { name: 'Въезд запрещён («кирпич»)', g: 'ban', svg: () => svg(`<circle cx="50" cy="50" r="46" fill="${R}" stroke="${W}" stroke-width="2"/><rect x="16" y="41" width="68" height="18" fill="${W}"/>`) },
+    x_nomove: { name: 'Движение запрещено', g: 'ban', svg: () => ring('') },
+    x_noleft: { name: 'Поворот налево запрещён', g: 'ban', svg: () => ring(`${arrowTurn('left')}${slash()}`) },
+    x_noright: { name: 'Поворот направо запрещён', g: 'ban', svg: () => ring(`${arrowTurn('right')}${slash()}`) },
+    x_nouturn: { name: 'Разворот запрещён', g: 'ban', svg: () => ring(`${uturn(K)}${slash()}`) },
+    x_noovertake: { name: 'Обгон запрещён', g: 'ban', svg: () => ring(`${car(35, 54, R, .95)}${car(65, 54, K, .95)}`) },
+    x_speed: { name: 'Ограничение максимальной скорости (3.24)', g: 'ban', svg: (n = 40) => ring(num(n, K, 36, 63)) },
+    x_speed_end: { name: 'Конец зоны ограничения максимальной скорости', g: 'ban', svg: (n = 40) => svg(`<circle cx="50" cy="50" r="44" fill="${W}" stroke="#777" stroke-width="3"/>${num(n, '#777', 36, 63)}<line x1="22" y1="78" x2="78" y2="22" stroke="#555" stroke-width="5"/>`) },
+    x_horn: { name: 'Подача звукового сигнала запрещена', g: 'ban', svg: () => ring(`<path d="M28,44 L40,44 L60,32 L60,68 L40,56 L28,56 Z" fill="${K}"/><path d="M66,40 Q72,50 66,60" stroke="${K}" stroke-width="4" fill="none"/>${slash()}`) },
+    x_nostop: { name: 'Остановка запрещена', g: 'ban', svg: () => svg(`<circle cx="50" cy="50" r="43" fill="${B}" stroke="${R}" stroke-width="9"/><g stroke="${R}" stroke-width="8"><line x1="22" y1="22" x2="78" y2="78"/><line x1="78" y1="22" x2="22" y2="78"/></g>`) },
+    x_nopark: { name: 'Стоянка запрещена', g: 'ban', svg: () => svg(`<circle cx="50" cy="50" r="43" fill="${B}" stroke="${R}" stroke-width="9"/><line x1="22" y1="22" x2="78" y2="78" stroke="${R}" stroke-width="8"/>`) },
+    x_weight: { name: 'Ограничение массы', g: 'ban', svg: () => ring(num('5т', K, 30, 61)) },
+    x_height: { name: 'Ограничение высоты', g: 'ban', svg: () => ring(`${num('3.5', K, 22, 57)}<polygon points="50,14 44,24 56,24" fill="${K}"/><polygon points="50,86 44,76 56,76" fill="${K}"/>`) },
+    x_end_all: { name: 'Конец зоны всех ограничений', g: 'ban', svg: () => svg(`<circle cx="50" cy="50" r="44" fill="${W}" stroke="#777" stroke-width="3"/><g stroke="#555" stroke-width="3"><line x1="20" y1="70" x2="70" y2="20"/><line x1="25" y1="76" x2="76" y2="25"/><line x1="30" y1="80" x2="80" y2="30"/></g>`) },
+    // Предписывающие
+    m_straight: { name: 'Движение прямо', g: 'must', svg: () => blueC(arrowUp(W)) },
+    m_right: { name: 'Движение направо', g: 'must', svg: () => blueC(arrowTurn('right', W)) },
+    m_left: { name: 'Движение налево', g: 'must', svg: () => blueC(arrowTurn('left', W)) },
+    m_straight_right: { name: 'Движение прямо или направо', g: 'must', svg: () => blueC(`<path d="M44,84 L44,30 L34,30 L50,12 L66,30 L56,30 L56,84 Z" fill="${W}"/><path d="M56,64 Q56,52 68,52 L72,52 L72,44 L86,57 L72,70 L72,62 L66,62 Q64,62 64,64 L64,84 L56,84 Z" fill="${W}"/>`) },
+    m_round: { name: 'Круговое движение', g: 'must', svg: () => blueC(roundArrows(W)) },
+    m_keep_right: { name: 'Объезд препятствия справа', g: 'must', svg: () => blueC(`<g transform="rotate(135 50 50)">${arrowUp(W, 50, .9)}</g>`) },
+    m_bike: { name: 'Велосипедная дорожка', g: 'must', svg: () => blueC(`<g stroke="${W}" stroke-width="4" fill="none"><circle cx="32" cy="60" r="11"/><circle cx="68" cy="60" r="11"/><path d="M32,60 L44,42 L60,42 L68,60 M44,42 L52,60 L60,42 M40,36 L48,36"/></g>`) },
+    m_ped: { name: 'Пешеходная дорожка', g: 'must', svg: () => blueC(person(50, 56, 1.4, W)) },
+    m_minspeed: { name: 'Ограничение минимальной скорости', g: 'must', svg: (n = 40) => blueC(num(n, W, 36, 63)) },
+    // Информационно-указательные и сервиса
+    i_ped: { name: 'Пешеходный переход', g: 'info', svg: () => sq(`<polygon points="50,14 88,84 12,84" fill="${W}"/>${person(50, 62, .95)}<g fill="${K}"><rect x="30" y="78" width="8" height="3"/><rect x="46" y="78" width="8" height="3"/><rect x="62" y="78" width="8" height="3"/></g>`) },
+    i_motorway: { name: 'Автомагистраль', g: 'info', svg: () => sq(`<path d="M20,90 L42,24 L58,24 L80,90 Z" fill="${W}"/><path d="M50,30 L50,44 M50,54 L50,68 M50,76 L50,88" stroke="${B}" stroke-width="4"/><rect x="18" y="16" width="64" height="8" fill="${W}"/>`, '#1a8a4a') },
+    i_living: { name: 'Жилая зона', g: 'info', svg: () => rect(`<polygon points="32,52 56,30 80,52" fill="${W}"/><rect x="38" y="52" width="36" height="30" fill="${W}"/>${person(104, 72, .9, W)}${person(126, 76, .7, W)}<circle cx="116" cy="84" r="5" fill="${W}"/>`) },
+    i_oneway: { name: 'Дорога с односторонним движением', g: 'info', svg: () => svg(`<rect x="15" y="5" width="70" height="90" rx="6" fill="${B}" stroke="${W}" stroke-width="2"/>${arrowUp(W, 50, 1.1)}`) },
+    i_bus: { name: 'Полоса для маршрутных транспортных средств', g: 'info', svg: () => sq(`<rect x="26" y="26" width="48" height="40" rx="6" fill="${W}"/><rect x="31" y="31" width="38" height="16" fill="${B}"/><circle cx="36" cy="70" r="5" fill="${W}"/><circle cx="64" cy="70" r="5" fill="${W}"/>`) },
+    i_parking: { name: 'Место стоянки', g: 'info', svg: () => sq(num('P', W, 62, 72)) },
+    i_hump: { name: 'Искусственная неровность', g: 'info', svg: () => sq(`<polygon points="50,14 88,84 12,84" fill="${W}"/><path d="M26,76 Q50,50 74,76 Z" fill="${K}"/>`) },
+    i_deadend: { name: 'Тупик', g: 'info', svg: () => sq(`<rect x="44" y="34" width="12" height="54" fill="${W}"/><rect x="24" y="18" width="52" height="16" fill="${R}"/>`) },
+    i_city_white: { name: 'Начало населённого пункта (белый фон)', g: 'info', svg: () => rect(`<text x="80" y="60" font-family="Arial" font-weight="700" font-size="22" text-anchor="middle" fill="${K}">ПАВЛОДАР</text>`, W) },
+    i_city_blue: { name: 'Начало населённого пункта (синий фон)', g: 'info', svg: () => rect(`<text x="80" y="60" font-family="Arial" font-weight="700" font-size="22" text-anchor="middle" fill="${W}">ПАВЛОДАР</text>`, B) },
+    s_hospital: { name: 'Больница', g: 'serv', svg: () => svg(`<rect x="15" y="5" width="70" height="90" rx="6" fill="${B}"/><rect x="22" y="12" width="56" height="56" fill="${W}"/><rect x="44" y="20" width="12" height="40" fill="${R}"/><rect x="30" y="34" width="40" height="12" fill="${R}"/>`) },
+    s_fuel: { name: 'Автозаправочная станция', g: 'serv', svg: () => svg(`<rect x="15" y="5" width="70" height="90" rx="6" fill="${B}"/><rect x="22" y="12" width="56" height="56" fill="${W}"/><rect x="36" y="22" width="20" height="40" rx="2" fill="${K}"/><rect x="40" y="27" width="12" height="10" fill="${W}"/><path d="M56,30 L64,36 L64,54 Q64,58 60,58" stroke="${K}" stroke-width="3" fill="none"/>`) },
+  };
+  const sign = (id, arg) => { const s = SIGNS[id]; return s ? s.svg(arg) : ''; };
+
+  // --- Светофор (большой) с выбором горящих сигналов
+  const trafficLight = (on = 'red') => svg(`<rect x="30" y="4" width="40" height="112" rx="10" fill="#222"/>${[['red', R, 24], ['yellow', Y, 60], ['green', '#1a9b4b', 96]].map(([k, c, y]) => `<circle cx="50" cy="${y}" r="14" fill="${on.includes(k) ? c : '#444'}"/>`).join('')}`, '0 0 100 120', 'sg tl');
+
+  // --- Регулировщик (вид спереди, условно)
+  const regulator = pose => {
+    const body = `<circle cx="60" cy="22" r="10" fill="#f1c27d"/><rect x="50" y="10" width="20" height="5" rx="2" fill="#1f3b73"/><rect x="47" y="33" width="26" height="38" rx="6" fill="#1f3b73"/><rect x="50" y="71" width="9" height="34" fill="#16294f"/><rect x="61" y="71" width="9" height="34" fill="#16294f"/>`;
+    let arms = '';
+    if (pose === 'side') arms = `<rect x="10" y="36" width="38" height="8" rx="4" fill="#1f3b73"/><rect x="72" y="36" width="38" height="8" rx="4" fill="#1f3b73"/><rect x="104" y="36" width="12" height="4" fill="#fff" stroke="#000" stroke-width=".5"/>`;
+    if (pose === 'down') arms = `<rect x="40" y="36" width="8" height="34" rx="4" fill="#1f3b73"/><rect x="72" y="36" width="8" height="34" rx="4" fill="#1f3b73"/>`;
+    if (pose === 'up') arms = `<rect x="72" y="0" width="8" height="40" rx="4" fill="#1f3b73"/><rect x="73" y="-6" width="5" height="10" fill="#fff" stroke="#000" stroke-width=".5"/><rect x="40" y="36" width="8" height="34" rx="4" fill="#1f3b73"/>`;
+    if (pose === 'forward') arms = `<ellipse cx="78" cy="44" rx="16" ry="7" fill="#1f3b73"/><rect x="90" y="40" width="14" height="5" fill="#fff" stroke="#000" stroke-width=".5"/><rect x="40" y="36" width="8" height="34" rx="4" fill="#1f3b73"/>`;
+    return svg(`<rect x="0" y="0" width="120" height="110" fill="#eef4fb" rx="10"/>${body}${arms}`, '0 -8 120 118', 'sg reg');
+  };
+
+  // --- Разметка
+  const marking = type => {
+    const road = `<rect x="0" y="0" width="200" height="80" fill="#5b6470" rx="6"/>`;
+    const W2 = '#fff';
+    const m = {
+      solid: `<rect x="0" y="38" width="200" height="4" fill="${W2}"/>`,
+      double: `<rect x="0" y="33" width="200" height="4" fill="${W2}"/><rect x="0" y="43" width="200" height="4" fill="${W2}"/>`,
+      dashed: Array.from({ length: 7 }, (_, i) => `<rect x="${6 + i * 30}" y="38" width="16" height="4" fill="${W2}"/>`).join(''),
+      combo: `<rect x="0" y="34" width="200" height="4" fill="${W2}"/>` + Array.from({ length: 7 }, (_, i) => `<rect x="${6 + i * 30}" y="43" width="16" height="4" fill="${W2}"/>`).join('') + `<text x="100" y="68" font-size="10" text-anchor="middle" fill="#fff" font-family="Arial">ваша полоса — со стороны прерывистой</text>`,
+      warn: Array.from({ length: 12 }, (_, i) => `<rect x="${4 + i * 17}" y="38" width="12" height="4" fill="${W2}"/>`).join(''),
+      stop: `<rect x="120" y="0" width="6" height="80" fill="${W2}"/>${car(90, 40, '#2a6fdb', 1.2)}`,
+      zebra: Array.from({ length: 7 }, (_, i) => `<rect x="80" y="${4 + i * 11}" width="40" height="6" fill="${W2}"/>`).join(''),
+      yield: Array.from({ length: 6 }, (_, i) => `<polygon points="120,${6 + i * 12} 120,${16 + i * 12} 106,${11 + i * 12}" fill="${W2}"/>`).join(''),
+      yellow: `<rect x="0" y="38" width="200" height="4" fill="#ffd400"/>` + Array.from({ length: 7 }, (_, i) => `<rect x="${6 + i * 30}" y="20" width="16" height="4" fill="${W2}" opacity=".5"/>`).join('') + `<text x="100" y="68" font-size="10" text-anchor="middle" fill="#ffd400" font-family="Arial">жёлтая (временная) главнее белой</text>`,
+      zigzag: `<polyline points="${Array.from({ length: 11 }, (_, i) => `${20 + i * 16},${i % 2 ? 66 : 76}`).join(' ')}" fill="none" stroke="#ffd400" stroke-width="3"/><rect x="0" y="6" width="200" height="3" fill="${W2}"/>`,
+    }[type] || '';
+    return svg(road + m, '0 0 200 80', 'sg mk');
+  };
+
+  // --- Схемы перекрёстков (вид сверху)
+  // cars: [{id:'A', color:'#2a6fdb', from:'S'|'N'|'E'|'W', move:'straight'|'left'|'right', blink?:bool}]
+  // signs: {S:'p_main', W:'p_yield'...}; main: ['S','E'] — направления главной дороги (подсветка); light: {NS:'green', EW:'red'}; tram: {from:'W', move:'straight'}; round:true
+  const ROT = { S: 0, W: 90, N: 180, E: 270 };
+  const rot = (x, y, a) => { const r = a * Math.PI / 180, dx = x - 150, dy = y - 150; return [150 + dx * Math.cos(r) - dy * Math.sin(r), 150 + dx * Math.sin(r) + dy * Math.cos(r)]; };
+  const PATHS = {
+    straight: 'M165,212 L165,28',
+    right: 'M165,212 C165,182 172,165 200,165 L274,165',
+    left: 'M165,212 C165,160 152,135 112,135 L26,135',
+    enter: 'M165,212 L165,200',
+  };
+  const ENDS = { straight: [165, 28, 0], right: [274, 165, 90], left: [26, 135, -90], enter: [165, 194, 0] };
+  const vehicle = (color, isTram) => isTram
+    ? `<rect x="-11" y="-30" width="22" height="60" rx="6" fill="${color}" stroke="#111" stroke-width="1.5"/><rect x="-8" y="-25" width="16" height="9" rx="2" fill="#cfe6ff"/>`
+    : `<rect x="-10" y="-17" width="20" height="34" rx="6" fill="${color}" stroke="#111" stroke-width="1.5"/><rect x="-7" y="-12" width="14" height="8" rx="2" fill="#cfe6ff"/><rect x="-7" y="8" width="14" height="5" rx="2" fill="#cfe6ff" opacity=".8"/>`;
+  const scene = (o = {}) => {
+    const parts = [];
+    parts.push(`<rect width="300" height="300" fill="#cfe8c9"/>`);
+    const roads = o.tjunction ? ['NS', 'W'] : ['NS', 'EW'];
+    if (o.round) {
+      parts.push(`<rect x="110" y="0" width="80" height="300" fill="#5b6470"/><rect x="0" y="110" width="300" height="80" fill="#5b6470"/><circle cx="150" cy="150" r="78" fill="#5b6470"/><circle cx="150" cy="150" r="34" fill="#cfe8c9" stroke="#fff" stroke-width="2"/>`);
+    } else {
+      parts.push(`<rect x="110" y="0" width="80" height="300" fill="#5b6470"/>`);
+      parts.push(o.tjunction ? `<rect x="0" y="110" width="190" height="80" fill="#5b6470"/>` : `<rect x="0" y="110" width="300" height="80" fill="#5b6470"/>`);
+      // осевые
+      const dash = (x1, y1, x2, y2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>`;
+      parts.push(dash(150, 0, 150, 108), dash(150, 192, 150, 300), dash(0, 150, 108, 150));
+      if (!o.tjunction) parts.push(dash(192, 150, 300, 150));
+      // главная дорога — подсветка
+      if (o.main) {
+        const seg = { N: 'M150,0 L150,150', S: 'M150,300 L150,150', W: 'M0,150 L150,150', E: 'M300,150 L150,150' };
+        parts.push(`<path d="${o.main.map(d => seg[d]).join(' ')}" stroke="${Y}" stroke-width="10" opacity=".35" fill="none" stroke-linecap="round"/>`);
+      }
+    }
+    if (o.tramTrack === 'EW') parts.push(`<g stroke="#2b2f36" stroke-width="2"><line x1="0" y1="157" x2="300" y2="157"/><line x1="0" y1="173" x2="300" y2="173"/></g>`);
+    if (o.tramTrack === 'NS') parts.push(`<g stroke="#2b2f36" stroke-width="2"><line x1="157" y1="0" x2="157" y2="300"/><line x1="173" y1="0" x2="173" y2="300"/></g>`);
+    // знаки у въездов
+    if (o.signs) for (const [d, id] of Object.entries(o.signs)) {
+      const [x, y] = rot(208, 222, ROT[d]);
+      parts.push(`<g transform="translate(${x - 14} ${y - 14})"><svg width="28" height="28" viewBox="0 0 100 100">${sign(id).replace(/^<svg[^>]*>|<\/svg>$/g, '')}</svg></g>`);
+    }
+    // светофоры
+    if (o.light) for (const d of ['S', 'N', 'E', 'W']) {
+      const axis = (d === 'S' || d === 'N') ? 'NS' : 'EW';
+      const st = o.light[axis]; if (!st) continue;
+      const [x, y] = rot(200, 200, ROT[d]);
+      const c = st === 'green' ? '#1a9b4b' : st === 'red' ? R : Y;
+      parts.push(`<g transform="translate(${x} ${y})"><rect x="-7" y="-7" width="14" height="14" rx="3" fill="#222"/><circle r="5" fill="${c}"/></g>`);
+    }
+    // регулировщик
+    if (o.reg) parts.push(`<g transform="translate(150 150)"><circle r="9" fill="#1f3b73" stroke="#fff" stroke-width="2"/><text y="4" font-size="9" text-anchor="middle" fill="#fff" font-family="Arial">Р</text></g>`);
+    // машины
+    const labels = [];
+    for (const c of (o.cars || [])) {
+      if (c.at) { // машина в произвольной точке (например, уже на кольце)
+        const [x, y, ang] = c.at;
+        parts.push(`<g transform="translate(${x} ${y}) rotate(${ang})">${vehicle(c.color, c.tram)}<path d="M0,-22 L0,-40" stroke="${c.color}" stroke-width="4" stroke-dasharray="6 4"/><polygon points="0,-48 7,-36 -7,-36" fill="${c.color}"/></g>`);
+        labels.push(`<g transform="translate(${x} ${y})"><circle r="9" fill="#fff" stroke="${c.color}" stroke-width="2.5"/><text y="4" font-size="11" font-weight="700" text-anchor="middle" fill="#111" font-family="Arial">${c.id}</text></g>`);
+        continue;
+      }
+      const a = ROT[c.from];
+      const path = PATHS[c.move] || PATHS.straight;
+      const [ex, ey, ea] = ENDS[c.move] || ENDS.straight;
+      parts.push(`<g transform="rotate(${a} 150 150)"><path d="${path}" fill="none" stroke="${c.color}" stroke-width="4" stroke-dasharray="7 5" opacity=".95"/><g transform="translate(${ex} ${ey}) rotate(${ea})"><polygon points="0,-9 8,6 -8,6" fill="${c.color}"/></g><g transform="translate(165 236)">${vehicle(c.color, c.tram)}${c.blink ? `<circle cx="${c.move === 'left' ? -10 : 10}" cy="-15" r="4" fill="#ffb300"/>` : ''}</g></g>`);
+      const [lx, ly] = rot(165, 236, a);
+      labels.push(`<g transform="translate(${lx} ${ly})"><circle r="9" fill="#fff" stroke="${c.color}" stroke-width="2.5"/><text y="4" font-size="11" font-weight="700" text-anchor="middle" fill="#111" font-family="Arial">${c.id}</text></g>`);
+    }
+    // пешеходы
+    if (o.peds) for (const p of o.peds) { const [x, y] = rot(p.x || 205, p.y || 120, ROT[p.side || 'S']); parts.push(`<g transform="translate(${x} ${y}) scale(.55)">${person(0, 0, 1, '#c2410c')}</g>`); }
+    return `<svg class="scene" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img">${parts.join('')}${labels.join('')}</svg>`;
+  };
+
+  // --- Дорога с полосами (перестроение, обгон)
+  const lanes = (o = {}) => {
+    const parts = [`<rect width="300" height="180" fill="#cfe8c9"/><rect x="0" y="30" width="300" height="120" fill="#5b6470"/>`];
+    if (o.solidCenter) parts.push(`<rect x="0" y="88" width="300" height="4" fill="#fff"/>`);
+    else parts.push(`<line x1="0" y1="90" x2="300" y2="90" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>`);
+    for (const c of (o.cars || [])) {
+      parts.push(`<g transform="translate(${c.x} ${c.y}) rotate(90)">${vehicle(c.color)}</g><g transform="translate(${c.x} ${c.y})"><circle r="9" fill="#fff" stroke="${c.color}" stroke-width="2.5"/><text y="4" font-size="11" font-weight="700" text-anchor="middle" font-family="Arial">${c.id}</text></g>`);
+      if (c.to) parts.push(`<path d="M${c.x + 20},${c.y} C${c.x + 60},${c.y} ${c.x + 60},${c.to} ${c.x + 100},${c.to}" stroke="${c.color}" stroke-width="4" stroke-dasharray="7 5" fill="none"/>`);
+      if (c.blink) parts.push(`<circle cx="${c.x + 16}" cy="${c.y + (c.blink === 'right' ? 10 : -10)}" r="4" fill="#ffb300"/>`);
+    }
+    return `<svg class="scene" viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg" role="img">${parts.join('')}</svg>`;
+  };
+
+  return { SIGNS, sign, trafficLight, regulator, marking, scene, lanes };
+})();
+
+/* ===== Учебные модули =====
+   Пометки:  <span class="src">…</span> — норма подтверждена по тексту ПДД РК (источник указан в разделе «О приложении»);
+             <span class="chk">сверьте с ПДД РК</span> — пересказ, который нужно сверить с официальным текстом.
+   Весь текст модулей — объяснение своими словами, а не официальная формулировка, кроме блоков с пометкой «Норма ПДД РК». */
+const CHK = '<span class="chk">сверьте с ПДД РК</span>';
+const SRC = t => `<span class="src">${t}</span>`;
+
+const TOPICS = [
+{ id: 't1', title: 'Общие положения и термины', icon: 'i_ped', sum: 'Слова, из которых состоят все вопросы экзамена: главная дорога, перекрёсток, обгон, остановка.',
+  sections: [
+  { h: 'Зачем учить термины', html: `<p>Половина ошибок на экзамене — из-за того, что путают похожие слова: <b>обгон</b> и <b>опережение</b>, <b>остановку</b> и <b>стоянку</b>, <b>перекрёсток</b> и <b>выезд со двора</b>. Разберитесь в них один раз — и многие вопросы решатся сами.</p>` },
+  { h: 'Дорога и её части', html: `<ul>
+    <li><b>Проезжая часть</b> — часть дороги для движения транспорта. Обочина и тротуар в неё не входят.</li>
+    <li><b>Полоса движения</b> — продольная полоса проезжей части, по которой едет один ряд машин.</li>
+    <li><b>Разделительная полоса</b> — элемент, который отделяет соседние проезжие части (газон, бордюр, барьер). От неё зависит скорость за городом: с ней легковой можно 110, без неё — 100.</li>
+    <li><b>Главная дорога</b> — дорога, обозначенная знаком «Главная дорога», а также дорога с твёрдым покрытием по отношению к грунтовой и любая дорога по отношению к выезду с прилегающей территории.</li>
+    <li><b>Прилегающая территория</b> — двор, АЗС, парковка, жилой массив. Выезд оттуда — <b>не перекрёсток</b>: вы уступаете всем.</li>
+    <li><b>Перекрёсток</b> — место пересечения или примыкания дорог на одном уровне. Выезды с прилегающих территорий перекрёстками не считаются.</li></ul>` },
+  { h: 'Движение и манёвры', html: `<ul>
+    <li><b>Обгон</b> — опережение машины с <b>выездом из своей полосы</b> (чаще на встречную) и возвращением обратно.</li>
+    <li><b>Опережение</b> — вы просто едете быстрее соседа в своей полосе. Это не обгон.</li>
+    <li><b>Уступить дорогу</b> — не начинать и не продолжать движение, если другой из-за вас будет вынужден изменить скорость или направление.</li>
+    <li><b>Вынужденная остановка</b> — остановка из-за неисправности, груза, состояния водителя или пассажира.</li></ul>` },
+  { h: 'Остановка и стоянка', html: `<ul><li><b>Остановка</b> — прекращение движения на короткое время (обычно до 5 минут) или дольше, если нужно для посадки/высадки людей или погрузки. ${CHK}</li>
+    <li><b>Стоянка</b> — более длительное прекращение движения, не связанное с посадкой, высадкой и погрузкой.</li></ul>
+    <div class="tip">Запоминалка: <b>высадить пассажира — остановка, ждать пассажира — стоянка</b>.</div>` },
+  { h: 'Видимость и время суток', html: `<ul><li><b>Тёмное время суток</b> — от конца вечерних сумерек до начала утренних.</li>
+    <li><b>Недостаточная видимость</b> — видимость дороги менее 300 м в туман, дождь, снег, а также в сумерки. ${CHK}</li>
+    <li><b>Населённый пункт</b> начинается и заканчивается знаками с его названием. На белом фоне — действуют городские правила, на синем — нет.</li></ul>` },
+  ] },
+
+{ id: 't2', title: 'Обязанности водителей', icon: 'p_stop', sum: 'Что водитель обязан иметь при себе, что ему запрещено и за что он отвечает.',
+  sections: [
+  { h: 'Что иметь при себе', html: `<ul><li>Водительское удостоверение нужной категории.</li><li>Документ о регистрации машины (техпаспорт).</li><li>Полис обязательного страхования ответственности владельцев ТС.</li></ul>${CHK}` },
+  { h: 'Перед поездкой и в пути', html: `<ul><li>Проверить исправность машины. С неисправными тормозами, рулём, сцепным устройством, а ночью — с негорящими фарами ехать нельзя.</li>
+    <li>Пристегнуться самому и следить, чтобы были пристёгнуты пассажиры. Мотоциклист и пассажир — в застёгнутых шлемах.</li>
+    <li>Днём включать ближний свет или дневные ходовые огни. ${SRC('ПДД РК, гл. 19')}</li>
+    <li>Детей до 12 лет перевозить в детском удерживающем устройстве или с приспособлением для штатных ремней, а на переднем сиденье — только в детском удерживающем устройстве. ${SRC('ПДД РК, перевозка детей')}</li></ul>` },
+  { h: 'Водителю запрещено', html: `<ul><li>Управлять машиной в состоянии опьянения (алкогольного, наркотического и т.п.), под действием лекарств, ухудшающих реакцию, в болезненном или утомлённом состоянии.</li>
+    <li>Передавать управление человеку, который пьян или не имеет при себе удостоверения нужной категории (кроме учебной езды).</li>
+    <li>Разговаривать по телефону, держа его в руке, во время движения. ${CHK}</li>
+    <li>Пересекать организованные колонны и занимать в них место.</li></ul>` },
+  { h: 'Спецмашины и колонны', html: `<p>Если приближается машина с <b>синим проблесковым маячком и сиреной</b>, водители обязаны уступить дорогу ей и сопровождаемым машинам. ${SRC('ПДД РК, гл. 6')}</p><p><b>Оранжевый или жёлтый маячок</b> преимущества не даёт — он лишь предупреждает об опасности (дорожная техника, крупногабаритный груз).</p>` },
+  ] },
+
+{ id: 't3', title: 'Дорожные знаки', icon: 'p_main', sum: 'Восемь групп знаков. Форма и цвет подсказывают смысл ещё до того, как вы разглядели рисунок.',
+  sections: [
+  { h: 'Форма = смысл', html: `<div class="shapes">
+    <div><span>${G.sign('w_other')}</span><b>Треугольник</b> — предупреждение об опасности</div>
+    <div><span>${G.sign('p_yield')}</span><b>Перевёрнутый треугольник, ромб, STOP</b> — приоритет</div>
+    <div><span>${G.sign('x_nomove')}</span><b>Круг с красной каймой</b> — запрет</div>
+    <div><span>${G.sign('m_straight')}</span><b>Синий круг</b> — «делай так»</div>
+    <div><span>${G.sign('i_parking')}</span><b>Синий квадрат/прямоугольник</b> — информация</div></div>` },
+  { h: 'Предупреждающие', html: `<p>Белый треугольник с красной каймой. Вне населённого пункта ставят за <b>150–300 м</b> до опасного места, в населённом пункте — за <b>50–100 м</b>. ${CHK}</p><p>Перед переездом дополнительно стоят таблички с красными наклонными полосами: 3 полосы — дальняя, 1 полоса — ближняя к переезду.</p>` },
+  { h: 'Приоритета', html: `<p>«Главная дорога» (жёлтый ромб) действует до знака «Конец главной дороги». «Уступите дорогу» — пропустить тех, кто на пересекаемой дороге. «STOP» — обязательно остановиться у стоп-линии (а если её нет — у края пересекаемой проезжей части) и только потом уступить и ехать.</p><div class="tip">Запоминалка: <b>жёлтый ромб — «я король», перевёрнутый треугольник — «я в гостях»</b>.</div>` },
+  { h: 'Запрещающие и зона их действия', html: `<p>Действие запрещающего знака заканчивается <b>на ближайшем перекрёстке</b> за ним. Если перекрёстков нет — в населённом пункте до его конца. Зону может уточнять табличка с расстоянием. ${CHK}</p>
+    <p>«Остановка запрещена» (красный крест на синем) — нельзя ни остановиться, ни встать на стоянку. «Стоянка запрещена» (одна полоса) — остановиться для посадки/высадки можно.</p>
+    <p>«Обгон запрещён» не запрещает обгонять тихоходные ТС, гужевые повозки, мопеды и двухколёсные мотоциклы без коляски. ${CHK}</p>` },
+  { h: 'Предписывающие, информационные, сервиса', html: `<p>Синий круг — обязательное направление или правило (только прямо, круговое движение, минимальная скорость). Синие прямоугольники — режим движения (жилая зона, односторонняя дорога, полоса для автобусов) и объекты. Знаки сервиса — больница, АЗС, телефон.</p><p>Подробно каждый знак — в карточках этого модуля.</p>` },
+  { h: 'Таблички', html: `<p>Таблички (знаки дополнительной информации) ставят под основным знаком. Они уточняют: <b>расстояние до объекта</b>, <b>зону действия</b>, <b>время действия</b>, <b>вид транспорта</b>, <b>направление главной дороги</b> на сложном перекрёстке. Табличка действует только вместе со своим знаком.</p>` },
+  ] },
+
+{ id: 't4', title: 'Дорожная разметка', icon: 'x_noovertake', sum: 'Сплошная — стена, прерывистая — дверь. Жёлтая временная главнее белой.',
+  sections: [
+  { h: 'Продольные линии', html: `<div class="mkgrid">
+    <figure>${G.marking('solid')}<figcaption><b>Сплошная</b> — пересекать нельзя</figcaption></figure>
+    <figure>${G.marking('double')}<figcaption><b>Двойная сплошная</b> — пересекать нельзя</figcaption></figure>
+    <figure>${G.marking('dashed')}<figcaption><b>Прерывистая</b> — пересекать можно</figcaption></figure>
+    <figure>${G.marking('combo')}<figcaption><b>Сплошная + прерывистая</b> — пересекать можно только со стороны прерывистой</figcaption></figure>
+    <figure>${G.marking('warn')}<figcaption><b>Частая прерывистая</b> — впереди сплошная, обгон не начинайте</figcaption></figure></div>` },
+  { h: 'Поперечные линии и другие', html: `<div class="mkgrid">
+    <figure>${G.marking('stop')}<figcaption><b>Стоп-линия</b> — место остановки при красном или знаке STOP</figcaption></figure>
+    <figure>${G.marking('zebra')}<figcaption><b>«Зебра»</b> — пешеходный переход</figcaption></figure>
+    <figure>${G.marking('yield')}<figcaption><b>Треугольники («акульи зубы»)</b> — место, где нужно уступить дорогу</figcaption></figure>
+    <figure>${G.marking('zigzag')}<figcaption><b>Жёлтый зигзаг</b> — остановка маршрутного транспорта, стоять нельзя</figcaption></figure>
+    <figure>${G.marking('yellow')}<figcaption><b>Жёлтая разметка</b> — временная, главнее белой</figcaption></figure></div>` },
+  { h: 'Кто главнее', html: `<p>Если временная (жёлтая) разметка противоречит постоянной (белой) — выполняйте <b>жёлтую</b>. Если разметка противоречит знакам — выполняйте <b>знаки</b>. ${CHK}</p>` },
+  ] },
+
+{ id: 't5', title: 'Светофор и регулировщик', icon: 'w_light', sum: 'Регулировщик главнее светофора, светофор главнее знаков приоритета.',
+  sections: [
+  { h: 'Сигналы светофора', html: `<div class="tlrow"><figure>${G.trafficLight('green')}<figcaption>Зелёный — можно. Мигающий зелёный — скоро жёлтый</figcaption></figure><figure>${G.trafficLight('yellow')}<figcaption>Жёлтый — нельзя, кроме случая, когда остановиться можно только экстренным торможением</figcaption></figure><figure>${G.trafficLight('red')}<figcaption>Красный — нельзя</figcaption></figure><figure>${G.trafficLight('red yellow')}<figcaption>Красный + жёлтый — нельзя, сейчас загорится зелёный</figcaption></figure></div>
+   <ul><li><b>Мигающий жёлтый</b> — светофор не регулирует, перекрёсток нерегулируемый, едем по знакам.</li><li><b>Зелёная стрелка в дополнительной секции</b> — можно ехать по стрелке, уступив всем, кто едет с других направлений.</li><li><b>Реверсивный светофор над полосой</b>: красный крест — нельзя по этой полосе, зелёная стрелка вниз — можно.</li><li><b>На ж/д переезде</b>: мигающий красный — стоп, мигающий бело-лунный — проезд разрешён.</li></ul>` },
+  { h: 'Регулировщик', html: `<div class="regrow"><figure>${G.regulator('side')}<figcaption>Руки в стороны или опущены</figcaption></figure><figure>${G.regulator('forward')}<figcaption>Правая рука вперёд</figcaption></figure><figure>${G.regulator('up')}<figcaption>Рука вверх</figcaption></figure></div>
+   <ul><li><b>Руки в стороны или опущены</b>: со стороны левого и правого бока — прямо и направо (трамвай — только прямо), пешеходы переходят. Со стороны груди и спины — стоп.</li>
+   <li><b>Правая рука вытянута вперёд</b>: со стороны левого бока — во всех направлениях; со стороны груди — только направо; со стороны правого бока и спины — стоп. Пешеходы — за спиной регулировщика.</li>
+   <li><b>Рука вверх</b> — как жёлтый: стоп всем, кроме тех, кто не успевает остановиться.</li></ul>
+   <div class="tip"><b>Стишок:</b> если палка смотрит в рот — делай правый поворот; если палка смотрит вправо — ехать ты не имеешь права; если палка смотрит влево — поезжай как королева; если грудь или спина — для тебя стоит стена.</div>` },
+  { h: 'Старшинство', html: `<p><b>Регулировщик → светофор → знаки приоритета → разметка.</b> Сигналы регулировщика отменяют и светофор, и знаки.</p>` },
+  ] },
+
+{ id: 't6', title: 'Начало движения и манёвры', icon: 'x_nouturn', sum: 'Поворотник заранее, уступить тем, кто едет прямо, и знать, где нельзя разворачиваться.',
+  sections: [
+  { h: 'Сигналы поворота', html: `<p>Поворотник включают <b>заранее</b> — до начала манёвра — и выключают сразу после него. Сигнал не даёт преимущества: включив его, вы всё равно должны убедиться, что никому не мешаете.</p>` },
+  { h: 'Перестроение', html: `${G.lanes({ cars: [{ id: 'А', color: '#2a6fdb', x: 70, y: 62, to: 118, blink: 'right' }, { id: 'Б', color: '#e4572e', x: 70, y: 118, to: 62, blink: 'left' }] })}
+   <p>При перестроении уступите тем, кто едет попутно, <b>не меняя полосы</b>. Если две машины перестраиваются одновременно навстречу друг другу, уступает та, у которой другая — <b>справа</b>. На схеме А уступает Б.</p>` },
+  { h: 'Повороты и разворот', html: `<ul><li><b>Направо</b> — из крайнего правого положения. <b>Налево и разворот</b> — из крайнего левого положения на проезжей части этого направления.</li>
+   <li><b>Выезд с прилегающей территории</b> (двор, АЗС, парковка) — уступить всем, кто на дороге, и пешеходам.</li>
+   <li><b>Разворот запрещён</b>: на пешеходных переходах, в тоннелях, на мостах, эстакадах и под ними, на ж/д переездах, у остановок маршрутного транспорта, там, где видимость меньше 100 м хотя бы в одну сторону.</li></ul>` },
+  { h: 'Задний ход', html: `<p>Задний ход запрещён на перекрёстках, пешеходных переходах, в тоннелях, на мостах, ж/д переездах, на автомагистрали и везде, где запрещён разворот. Если обзор плохой — попросите кого-нибудь помочь.</p><div class="tip">Запоминалка: <b>где нельзя развернуться — там нельзя и сдавать назад</b>, плюс перекрёсток и автомагистраль.</div>` },
+  ] },
+
+{ id: 't7', title: 'Расположение на дороге', icon: 'i_oneway', sum: 'Правостороннее движение, выбор полосы, дистанция и боковой интервал.',
+  sections: [
+  { h: 'Правостороннее движение', html: `<p>В Казахстане движение правостороннее: держитесь правой стороны проезжей части. На дороге с двусторонним движением выезжать на встречную половину можно только для разрешённого обгона, объезда и поворота налево.</p>` },
+  { h: 'Сколько полос', html: `<ul><li>Если полос две для каждого направления и больше — <b>на встречную выезжать нельзя</b>.</li>
+   <li>Если разметки нет, полосы определяет сам водитель с учётом ширины проезжей части и габаритов машин.</li>
+   <li>Грузовикам тяжелее 3,5 т вне населённого пункта на многополосной дороге обычно разрешены только две правые полосы (кроме поворота и разворота). ${CHK}</li></ul>` },
+  { h: 'Дистанция и интервал', html: `<p>Держите <b>дистанцию</b>, которая позволит остановиться, если передний резко затормозит, и <b>боковой интервал</b>, безопасный для движения. Практическое правило — «две секунды» до впереди идущего, на мокрой дороге больше.</p>` },
+  { h: 'Обочина и тротуар', html: `<p>Движение по обочинам, тротуарам и пешеходным дорожкам запрещено. Исключение — подъезд к зданию, если нет другого пути, и работа спецслужб. ${CHK}</p>` },
+  ] },
+
+{ id: 't8', title: 'Скорость движения', icon: 'x_speed', sum: 'Город 60, грузовики и автобусы 50, двор 20. За городом — таблица по группам.',
+  sections: [
+  { h: 'В населённом пункте', html: `<div class="norm"><div class="normh">Норма ПДД РК (п. 73)</div><ul><li>Все транспортные средства — не более <b>60 км/ч</b>. Знаком 3.24 можно поднять скорость, но не выше <b>90 км/ч</b>.</li><li>Автобусы и грузовые автомобили — не более <b>50 км/ч</b> (с 23.11.2025).</li><li>Жилые зоны и дворы — не более <b>20 км/ч</b>.</li></ul></div>` },
+  { h: 'Вне населённого пункта', html: `<div class="norm"><div class="normh">Норма ПДД РК (п. 74)</div><table class="spd"><thead><tr><th>Кто</th><th>Магистраль</th><th>С разд. полосой</th><th>Остальные</th></tr></thead><tbody>
+   <tr><td>Легковые, мотоциклы</td><td>140</td><td>110</td><td>100</td></tr>
+   <tr><td>Грузовые до 3,5 т, междугородние автобусы, микроавтобусы</td><td>110</td><td>100</td><td>90</td></tr>
+   <tr><td>Другие автобусы (в т.ч. с детьми), легковые с прицепом, грузовые свыше 3,5 т</td><td>90</td><td>80</td><td>70</td></tr></tbody></table></div>
+   <div class="norm"><div class="normh">Норма ПДД РК (п. 75)</div><ul><li>Люди в кузове грузовика — не более <b>60 км/ч</b>.</li><li>Буксировка — не более <b>50 км/ч</b>.</li></ul></div>` },
+  { h: 'Как запомнить', html: `<ol><li>Разделительная полоса даёт <b>+10</b> к обычной дороге.</li><li>Третья группа = вторая <b>минус 20</b> в каждой колонке.</li><li>Прицеп и дети — всегда самая медленная группа.</li></ol>` },
+  { h: 'Что ещё запрещено', html: `<ul><li>Превышать максимальную скорость — ту, что ниже: по ПДД, по знаку или по техническим характеристикам машины.</li><li>Без необходимости ехать слишком медленно и мешать другим.</li><li>Резко тормозить, если это не нужно, чтобы избежать ДТП.</li></ul>` },
+  ] },
+
+{ id: 't9', title: 'Обгон, опережение, встречный разъезд', icon: 'x_noovertake', sum: 'Когда обгон запрещён, кто уступает на узкой дороге и на спуске.',
+  sections: [
+  { h: 'Перед обгоном', html: `<p>Убедитесь, что полоса, на которую выезжаете, свободна на достаточном расстоянии и вы сможете вернуться, никому не помешав.</p>${G.lanes({ solidCenter: false, cars: [{ id: 'А', color: '#2a6fdb', x: 60, y: 118 }, { id: 'Б', color: '#e4572e', x: 150, y: 118, blink: 'left' }] })}<p class="cap">Б включил левый поворотник — А обгонять его слева нельзя.</p>` },
+  { h: 'Обгон запрещён, если', html: `<ul><li>впереди идущий сам обгоняет или объезжает препятствие;</li><li>впереди идущий по вашей полосе подал сигнал поворота налево;</li><li>вас уже начали обгонять сзади;</li><li>после обгона вы не сможете вернуться в свою полосу, не создав помех.</li></ul>` },
+  { h: 'Обгон запрещён в местах', html: `<ul><li>на регулируемых перекрёстках с выездом на встречную полосу, а на нерегулируемых — если вы едете не по главной;</li><li>на пешеходных переходах, если на них есть пешеходы ${SRC('ПДД РК, гл. 11')};</li><li>на ж/д переездах и ближе <b>100 м</b> перед ними;</li><li>на мостах, эстакадах, путепроводах и под ними, в тоннелях;</li><li>в конце подъёма, на опасных поворотах и других участках с ограниченной видимостью.</li></ul>` },
+  { h: 'Если обгоняют вас', html: `<p>Водителю, которого обгоняют, запрещено мешать обгону — например, повышать скорость.</p>` },
+  { h: 'Встречный разъезд', html: `<p>Если препятствие на вашей стороне — уступает тот, на чьей стороне препятствие. На крутом спуске (без знаков приоритета) уступает тот, кто едет <b>вниз</b>: тому, кто едет вверх, тяжелее снова тронуться.</p>` },
+  ] },
+
+{ id: 't10', title: 'Остановка и стоянка', icon: 'x_nostop', sum: 'Где нельзя останавливаться: 5 м до перехода и перекрёстка, 15 м до остановки, 50 м от переезда для стоянки.',
+  sections: [
+  { h: 'Как ставить машину', html: `<p>Останавливаться и стоять можно на правой стороне дороги, на обочине или у края проезжей части, параллельно ему и в один ряд. На левой стороне — только в населённом пункте на дорогах с одной полосой в каждую сторону без трамвайных путей посередине и на дорогах с односторонним движением. ${CHK}</p>` },
+  { h: 'Остановка запрещена', html: `<ul><li>на пешеходных переходах и ближе <b>5 м</b> перед ними;</li><li>на перекрёстках и ближе <b>5 м</b> от края пересекаемой проезжей части;</li><li>ближе <b>15 м</b> от остановки маршрутного транспорта;</li><li>в тоннелях, на мостах, эстакадах, путепроводах и под ними;</li><li>на трамвайных путях и рядом с ними, если это мешает трамваям;</li><li>на ж/д переездах;</li><li>там, где машина закроет другим водителям сигналы светофора и знаки.</li></ul>${CHK}` },
+  { h: 'Стоянка запрещена', html: `<ul><li>везде, где запрещена остановка;</li><li>ближе <b>50 м</b> от ж/д переезда;</li><li>вне населённых пунктов на проезжей части дорог со знаком «Главная дорога».</li></ul>${SRC('ПДД РК, гл. 12')}` },
+  { h: 'Знаки', html: `<div class="shapes"><div><span>${G.sign('x_nostop')}</span><b>Остановка запрещена</b> — крест, «не стой ни секунды»</div><div><span>${G.sign('x_nopark')}</span><b>Стоянка запрещена</b> — одна полоса, «ненадолго можно»</div></div>` },
+  ] },
+
+{ id: 't11', title: 'Проезд перекрёстков', icon: 'w_equal', sum: 'Алгоритм: регулировщик → светофор → знаки → помеха справа. Трамвай и повороты налево.',
+  sections: [
+  { h: 'Алгоритм', html: `<ol><li><b>Есть регулировщик?</b> Слушаем его.</li><li><b>Работает светофор?</b> Едем по сигналам.</li><li><b>Есть знаки приоритета?</b> Главная едет первой.</li><li><b>Ничего нет?</b> Уступаем тому, кто <b>справа</b>.</li></ol>` },
+  { h: 'Помеха справа', html: `${G.scene({ cars: [{ id: 'А', color: '#2a6fdb', from: 'S', move: 'straight' }, { id: 'Б', color: '#e4572e', from: 'W', move: 'straight' }] })}<p class="cap">Равнозначный перекрёсток. Для Б машина А — справа, поэтому Б уступает. Первым едет А.</p>` },
+  { h: 'Поворот налево', html: `${G.scene({ cars: [{ id: 'А', color: '#2a6fdb', from: 'S', move: 'left', blink: true }, { id: 'Б', color: '#e4572e', from: 'N', move: 'straight' }] })}<p class="cap">При повороте налево и развороте уступите встречным, которые едут прямо и направо. Первым едет Б.</p>` },
+  { h: 'Регулируемый перекрёсток', html: `<ul><li>По зелёному при повороте налево — уступить встречным, едущим прямо и направо.</li><li>При повороте — уступить пешеходам и велосипедистам на дороге, куда поворачиваете.</li><li>Загорелся зелёный — пропустите тех, кто заканчивает проезд, и пешеходов, не закончивших переход. ${SRC('ПДД РК, гл. 13')}</li><li>Если сигнал разрешает движение и трамваю, и вам — у трамвая преимущество. ${SRC('ПДД РК, гл. 13')}</li></ul>` },
+  { h: 'Нерегулируемый перекрёсток', html: `<ul><li><b>Неравнозначный:</b> со второстепенной уступают всем на главной.</li><li><b>Главная поворачивает:</b> водители на главной между собой — по правилу правой руки; на второстепенной — тоже между собой.</li><li><b>Равнозначный:</b> помеха справа. Трамвай едет первым независимо от направления.</li><li><b>Не видно покрытия и нет знаков</b> — считайте, что вы на второстепенной.</li><li><b>Круговое движение:</b> смотрите на знаки перед въездом. Если знаков приоритета нет — помеха справа.</li><li><b>Затор за перекрёстком</b> — въезжать нельзя даже на зелёный.</li></ul>` },
+  ] },
+
+{ id: 't12', title: 'Пешеходы и остановки', icon: 'w_ped', sum: 'Кому уступать на переходах и у остановок маршрутного транспорта.',
+  sections: [
+  { h: 'Нерегулируемый переход', html: `<p>Водитель уступает дорогу пешеходам, переходящим проезжую часть его направления по нерегулируемому пешеходному переходу. ${SRC('ПДД РК, гл. 14')}</p><p>Если перед переходом остановилась машина в соседней полосе — продолжать движение можно, только убедившись, что перед ней нет пешеходов. ${CHK}</p>` },
+  { h: 'Регулируемый переход', html: `<p>Когда загорается зелёный, дайте пешеходам закончить переход. При повороте уступите пешеходам на той дороге, куда поворачиваете.</p>` },
+  { h: 'У остановок', html: `<p>Уступите пешеходам, которые идут к стоящему на остановке автобусу или трамваю или от него <b>со стороны дверей</b>, если посадка идёт с проезжей части или с площадки на ней. ${SRC('ПДД РК, гл. 14')}</p>` },
+  { h: 'Особые пешеходы', html: `<p>Слепой пешеход с белой тростью — всегда уступить. Дети на дороге — снизить скорость и быть готовым остановиться.</p>` },
+  ] },
+
+{ id: 't13', title: 'Железнодорожные переезды', icon: 'w_rail_gate', sum: 'Где остановиться, когда проезд запрещён, что делать при вынужденной остановке на путях.',
+  sections: [
+  { h: 'Главное правило', html: `<p>Пересекать пути можно только по переездам, уступая дорогу поезду. Перед переездом посмотрите на знаки, светофор, шлагбаум и дежурного и убедитесь, что поезда нет.</p>` },
+  { h: 'Где остановиться', html: `<p>Если проезд запрещён — у стоп-линии или знака STOP; если их нет — не ближе <b>5 м</b> от шлагбаума или светофора; если нет и их — не ближе <b>10 м</b> до ближайшего рельса. ${CHK}</p>` },
+  { h: 'Выезжать на переезд запрещено', html: `<ul><li>при закрытом или начинающем закрываться шлагбауме;</li><li>при запрещающем сигнале светофора (мигающий красный) или дежурного;</li><li>если за переездом затор и вы остановитесь на путях;</li><li>если к переезду в пределах видимости приближается поезд.</li></ul><p>Также запрещено объезжать шлагбаум и останавливаться на переезде.</p>` },
+  { h: 'Рядом с переездом', html: `<ul><li>Обгон запрещён на переезде и ближе <b>100 м</b> перед ним.</li><li>Стоянка запрещена ближе <b>50 м</b> от переезда. ${SRC('ПДД РК, гл. 12')}</li><li>Разворот и задний ход на переезде запрещены.</li></ul>` },
+  { h: 'Вынужденная остановка на путях', html: `<p>Сразу высадите людей и постарайтесь освободить переезд. Если не получается — пошлите двух человек навстречу поезду на 1000 м в обе стороны с сигналом остановки; сигнал общей тревоги — один длинный и три коротких звуковых сигнала. ${CHK}</p>` },
+  ] },
+
+{ id: 't14', title: 'Автомагистрали', icon: 'i_motorway', sum: 'Скорость до 140 и список того, что на магистрали запрещено.',
+  sections: [
+  { h: 'Скорость', html: `<div class="norm"><div class="normh">Норма ПДД РК (п. 74)</div><p>Легковые и мотоциклы — по знаку 3.24, но не более <b>140 км/ч</b>; грузовые до 3,5 т и междугородние автобусы — 110; остальные автобусы, легковые с прицепом и грузовые свыше 3,5 т — 90.</p></div>` },
+  { h: 'На автомагистрали запрещено', html: `<ul><li>движение пешеходов, домашних животных, велосипедов, мопедов, тракторов и самоходных машин;</li><li>движение ТС, которые не могут ехать быстрее 40 км/ч; ${CHK}</li><li>учебная езда;</li><li>разворот, въезд в технологические разрывы разделительной полосы, задний ход;</li><li>остановка вне специальных площадок (стоянок);</li><li>грузовикам тяжелее 3,5 т — ехать дальше второй полосы.</li></ul>${CHK}` },
+  { h: 'Вынужденная остановка', html: `<p>Включите аварийку, выставьте знак аварийной остановки (вне населённого пункта — не ближе 30 м) и постарайтесь съехать с проезжей части.</p>` },
+  ] },
+
+{ id: 't15', title: 'Приоритет и спецсигналы', icon: 'i_bus', sum: 'Синие маячки с сиреной, маршрутный транспорт, трамвай.',
+  sections: [
+  { h: 'Синий маячок и сирена', html: `<div class="norm"><div class="normh">Норма ПДД РК (гл. 6)</div><p>При приближении транспортных средств с включёнными проблесковым маячком синего цвета и специальным звуковым сигналом водители обязаны уступить дорогу для их беспрепятственного проезда и проезда сопровождаемых ими машин.</p></div><p>Только маячок без сирены преимущества не даёт. Пешеходы при приближении таких машин не переходят дорогу, а уже вышедшие — освобождают проезжую часть.</p>` },
+  { h: 'Оранжевый и жёлтый маячок', html: `<p>Не даёт преимущества. Предупреждает об опасности: дорожная техника, крупногабаритный или опасный груз. Таким машинам разрешено отступать от некоторых знаков и разметки, но не от «Уступите дорогу», STOP, «Обгон запрещён» и ряда других знаков. ${SRC('ПДД РК, изм. 2026')}</p>` },
+  { h: 'Маршрутный транспорт', html: `<ul><li>По полосе для маршрутных ТС другим машинам ехать запрещено.</li><li>В населённом пункте уступите автобусу, который трогается от обозначенной остановки. ${CHK}</li><li>Трамвай на равнозначном перекрёстке — первым; при одновременном разрешающем сигнале — тоже первым.</li></ul>` },
+  ] },
+
+{ id: 't16', title: 'Учебная езда, пассажиры, буксировка', icon: 'w_kids', sum: 'Кто учит, как перевозить людей и детей, как буксировать.',
+  sections: [
+  { h: 'Учебная езда', html: `<ul><li>Обучаемый обязан знать и выполнять ПДД.</li><li>На дорогах — только с инструктором на учебном автомобиле с дублирующими педалями и опознавательным знаком. ${CHK}</li><li>Учебная езда запрещена на дорогах из объявленного перечня ${SRC('ПДД РК, гл. «Учебная езда»')} и на автомагистралях.</li></ul>` },
+  { h: 'Перевозка пассажиров', html: `<ul><li>Количество пассажиров — не больше числа мест по техпаспорту, все пристёгнуты.</li><li>Дети до 12 лет — в детском удерживающем устройстве или с приспособлением для ремня; спереди — только в детском удерживающем устройстве. ${SRC('ПДД РК')}</li><li>Люди в кузове грузовика — скорость не более 60 км/ч. ${SRC('ПДД РК, п. 75')}</li></ul>` },
+  { h: 'Буксировка', html: `<ul><li>Скорость — не более <b>50 км/ч</b>. ${SRC('ПДД РК, п. 75')}</li><li>Гибкая сцепка (трос) — расстояние 4–6 м, жёсткая — не более 4 м. ${CHK}</li><li>На тросе нельзя буксировать в гололедицу и машину с неработающими тормозами или рулём.</li><li>За рулём буксируемой машины должен быть водитель (кроме жёсткой сцепки, повторяющей траекторию).</li></ul>` },
+  ] },
+
+{ id: 't17', title: 'Дорожно-транспортные происшествия', icon: 'w_other', sum: 'Что делать сразу после ДТП, знак аварийной остановки, вызов помощи.',
+  sections: [
+  { h: 'Сразу после ДТП', html: `<ol><li>Остановиться, не трогать машину и предметы, связанные с ДТП.</li><li>Включить аварийную сигнализацию и выставить знак аварийной остановки.</li><li>Помочь пострадавшим, вызвать скорую и полицию.</li><li>Записать свидетелей, дождаться полиции.</li></ol>${CHK}` },
+  { h: 'Знак аварийной остановки', html: `<div class="norm"><div class="normh">Норма ПДД РК (гл. 7)</div><p>Не менее <b>15 м</b> от машины в населённом пункте и <b>30 м</b> вне населённого пункта.</p></div><p>Аварийку включают также при вынужденной остановке там, где стоять запрещено, при ослеплении фарами и при буксировке (на буксируемой машине).</p>` },
+  { h: 'Номера экстренных служб', html: `<p><b>112</b> — единый номер. <b>101</b> — пожарные, <b>102</b> — полиция, <b>103</b> — скорая.</p>` },
+  ] },
+
+{ id: 't18', title: 'Основы безопасности', icon: 'w_slippery', sum: 'Тормозной путь, занос, гололёд, ремни и первая помощь — без паники.',
+  sections: [
+  { h: 'Остановочный путь', html: `<p>Остановочный путь = путь за время реакции водителя (около 1 секунды) + тормозной путь. При вдвое большей скорости тормозной путь растёт примерно <b>в четыре раза</b>. На мокрой и обледенелой дороге он ещё длиннее.</p>` },
+  { h: 'Занос и скользкая дорога', html: `<ul><li>Двигайтесь плавно: без резкого газа, торможения и руля.</li><li>При заносе задней оси поверните руль <b>в сторону заноса</b> и не тормозите резко.</li><li>Аквапланирование (машина «поплыла» по воде) — плавно сбросить газ, руль держать прямо.</li></ul>` },
+  { h: 'Видимость и усталость', html: `<ul><li>Днём — ближний свет или ДХО. Ночью при встречной машине переключайтесь с дальнего на ближний.</li><li>Ослепили фары — включить аварийку, не менять полосу, снизить скорость и остановиться.</li><li>Усталость опасна как опьянение: делайте перерывы.</li></ul>` },
+  { h: 'Первая помощь — основы', html: `<ul><li>Сначала безопасность: аварийка, знак, жилет.</li><li>Вызвать помощь (112) и не оставлять пострадавшего.</li><li>Сильное кровотечение — давящая повязка или прижатие раны; жгут — только при артериальном кровотечении из конечности.</li><li>Без сознания, но дышит — повернуть на бок (устойчивое боковое положение).</li></ul>${CHK}` },
+  ] },
+];
+
+/* ===== Карточки ===== */
+// Подробности для знаков: m — значение, r — как применять, z — зона действия, e — пример, x — типичная ошибка на экзамене
+const SIGN_INFO = {
+  w_rail_gate: { m: 'Впереди переезд со шлагбаумом.', r: 'Снизьте скорость, следите за светофором и шлагбаумом. Обгон запрещён ближе 100 м до переезда.', z: 'Ставят заранее, вместе с табличками с полосами.', e: 'Шлагбаум начал опускаться — выезжать нельзя.', x: 'Путают с переездом без шлагбаума: здесь нарисован забор, там — паровоз.' },
+  w_rail_nogate: { m: 'Впереди переезд без шлагбаума.', r: 'Подъезжайте медленно, смотрите в обе стороны. Если виден поезд — ждите.', z: 'Ставят заранее, вместе с табличками.', e: 'Поезд в пределах видимости — остановиться не ближе 10 м до рельса.', x: 'Думают, что без шлагбаума можно ехать без остановки при любом поезде.' },
+  w_rail_plates: { m: 'Таблички перед переездом.', r: 'Три полосы — дальняя табличка, две — средняя, одна — ближняя к переезду.', z: 'Перед переездом, справа от дороги.', e: 'Увидели табличку с одной полосой — переезд совсем близко.', x: 'Считают, что ближняя табличка — с тремя полосами.' },
+  w_tram: { m: 'Впереди пересечение с трамвайными путями.', r: 'Будьте готовы уступить трамваю.', z: 'Перед пересечением.', e: 'На равнозначном перекрёстке трамвай едет первым.', x: 'Забывают, что у трамвая преимущество независимо от его направления.' },
+  w_equal: { m: 'Впереди перекрёсток равнозначных дорог.', r: 'Действует правило «помеха справа».', z: 'Перед перекрёстком.', e: 'Справа подъезжает машина — пропустите её.', x: 'Путают с «Пересечением со второстепенной» — там вы на главной.' },
+  w_minor: { m: 'Впереди пересечение со второстепенной дорогой; вы на главной.', r: 'Вы едете первыми, но будьте внимательны.', z: 'Перед перекрёстком (вне населённого пункта).', e: 'Машина справа на второстепенной обязана вас пропустить.', x: 'Считают, что главную обозначает только жёлтый ромб.' },
+  w_round: { m: 'Впереди перекрёсток с круговым движением.', r: 'Готовьтесь к въезду на кольцо, смотрите на знаки приоритета.', z: 'Перед перекрёстком.', e: 'Перед кольцом стоит «Уступите дорогу» — пропускаете тех, кто на кольце.', x: 'Путают с предписывающим синим знаком «Круговое движение».' },
+  w_light: { m: 'Впереди перекрёсток или переход со светофором.', r: 'Будьте готовы остановиться.', z: 'Перед объектом.', e: 'Светофор за поворотом — сбросьте скорость заранее.', x: 'Считают, что знак сам по себе регулирует движение.' },
+  w_turn: { m: 'Опасный поворот с ограниченной видимостью.', r: 'Снизьте скорость. Обгон в таких местах запрещён.', z: 'Перед поворотом.', e: 'За поворотом может стоять машина.', x: 'Забывают, что обгон на опасном повороте запрещён.' },
+  w_descent: { m: 'Крутой спуск; цифра — уклон в процентах.', r: 'Тормозите двигателем, держите дистанцию. На узком месте уступает тот, кто едет вниз.', z: 'Перед спуском.', e: 'Встречная машина поднимается — вы на спуске, вы уступаете.', x: 'Думают, что уступает тот, кто едет в гору.' },
+  w_slippery: { m: 'Скользкая дорога.', r: 'Снизьте скорость, двигайтесь плавно, увеличьте дистанцию.', z: 'Перед участком.', e: 'Гололёд — никаких резких манёвров.', x: '—' },
+  w_narrow: { m: 'Сужение дороги.', r: 'Будьте готовы пропустить встречных; смотрите на знаки приоритета.', z: 'Перед участком.', e: 'Препятствие на вашей стороне — уступаете вы.', x: 'Путают с «Неровной дорогой».' },
+  w_bump: { m: 'Неровная дорога (волны, выбоины).', r: 'Снизьте скорость.', z: 'Перед участком.', e: '—', x: 'Путают с «Искусственной неровностью» (синий квадрат).' },
+  w_ped: { m: 'Впереди пешеходный переход.', r: 'Снизьте скорость, будьте готовы пропустить пешеходов.', z: 'Ставят заранее (вне города — особенно).', e: 'Сам переход обозначен синим квадратным знаком.', x: 'Путают с синим квадратным «Пешеходным переходом», который стоит прямо на переходе.' },
+  w_kids: { m: 'Возможно появление детей (школа, площадка).', r: 'Снизьте скорость, будьте готовы остановиться.', z: 'Перед участком.', e: 'Дети могут выбежать из-за стоящей машины.', x: '—' },
+  w_works: { m: 'Дорожные работы.', r: 'Снизьте скорость, следуйте временной (жёлтой) разметке и знакам.', z: 'Перед участком.', e: 'Жёлтая разметка противоречит белой — едем по жёлтой.', x: '—' },
+  w_other: { m: 'Опасность, для которой нет отдельного знака.', r: 'Снизьте скорость, будьте внимательны.', z: 'Перед участком.', e: '—', x: '—' },
+  p_main: { m: 'Вы на главной дороге: на нерегулируемых перекрёстках проезжаете первыми.', r: 'Действует до знака «Конец главной дороги». Табличка может показать, куда поворачивает главная.', z: 'Ставят в начале дороги и перед перекрёстками.', e: 'Справа выезжает машина со второстепенной — она уступает вам.', x: 'Забывают, что на светофоре знаки приоритета не действуют, пока светофор работает.' },
+  p_main_end: { m: 'Главная дорога заканчивается.', r: 'Дальше — по знакам или по правилу «помеха справа».', z: 'Перед перекрёстком.', e: 'Дальше равнозначный перекрёсток — пропустите машину справа.', x: '—' },
+  p_yield: { m: 'Уступите дорогу тем, кто едет по пересекаемой дороге.', r: 'Остановиться не обязательно, если никому не мешаете.', z: 'Непосредственно перед перекрёстком или сужением.', e: 'Дорога пуста — можно проехать без остановки.', x: 'Путают со STOP, где остановка обязательна всегда.' },
+  p_stop: { m: 'Остановка обязательна, затем — уступить.', r: 'Остановиться у стоп-линии, а если её нет — у края пересекаемой проезжей части.', z: 'Перед перекрёстком или переездом.', e: 'Перекрёсток пустой — всё равно сначала полная остановка.', x: 'Проезжают без остановки, если «никого нет».' },
+  p_oncoming: { m: 'На узком участке вы уступаете встречным (ваша стрелка красная).', r: 'Не въезжайте на участок, если встречный не сможет разъехаться.', z: 'Перед узким участком.', e: 'Мост на одну машину, навстречу едет грузовик — ждёте.', x: 'Путают со знаком в синем квадрате, где преимущество у вас.' },
+  p_over_oncoming: { m: 'На узком участке встречные уступают вам.', r: 'Проезжайте, но убедитесь, что встречный вас пропускает.', z: 'Перед узким участком.', e: '—', x: 'Путают с круглым знаком «Преимущество встречного движения».' },
+  x_noentry: { m: 'Въезд всем транспортным средствам в этом направлении запрещён.', r: 'Не распространяется на маршрутный транспорт.', z: 'Ставят перед участком, обычно на выезде с односторонней дороги.', e: 'Выезд с односторонней улицы — въезжать навстречу нельзя.', x: 'Путают с «Движение запрещено» (пустой белый круг).' },
+  x_nomove: { m: 'Движение всех транспортных средств запрещено.', r: 'Исключения устанавливают таблички (например, для жителей или обслуживающих).', z: 'Перед участком.', e: '—', x: 'Путают с «кирпичом».' },
+  x_noleft: { m: 'Поворот налево запрещён.', r: 'Разворот при этом знаке разрешён.', z: 'Перед перекрёстком, где установлен.', e: 'Знак перед перекрёстком — можно развернуться, но не повернуть налево.', x: 'Думают, что запрещён и разворот.' },
+  x_noright: { m: 'Поворот направо запрещён.', r: 'Действует на перекрёстке, перед которым установлен.', z: 'Перед перекрёстком.', e: '—', x: '—' },
+  x_nouturn: { m: 'Разворот запрещён.', r: 'Поворот налево при этом знаке разрешён.', z: 'Перед перекрёстком или участком.', e: 'Знак перед перекрёстком — налево можно, развернуться нельзя.', x: 'Думают, что запрещён и поворот налево.' },
+  x_noovertake: { m: 'Обгон запрещён.', r: 'Можно обгонять тихоходные ТС, гужевые повозки, мопеды и двухколёсные мотоциклы без коляски.', z: 'До ближайшего перекрёстка, в населённом пункте без перекрёстков — до его конца.', e: 'После перекрёстка запрет закончился.', x: 'Думают, что нельзя обогнать мопед.' },
+  x_speed: { m: 'Ехать быстрее указанной скорости запрещено.', r: 'Действует, даже если по ПДД для этой дороги разрешено больше.', z: 'До ближайшего перекрёстка или знака отмены.', e: 'Знак 40 за городом — едем не больше 40.', x: 'Считают, что знак действует бесконечно, даже после перекрёстка.' },
+  x_speed_end: { m: 'Конец ограничения скорости.', r: 'Дальше — общие ограничения ПДД.', z: 'С места установки.', e: '—', x: '—' },
+  x_horn: { m: 'Подавать звуковой сигнал запрещено.', r: 'Кроме случаев, когда сигнал нужен, чтобы предотвратить ДТП.', z: 'Обычно в населённом пункте, до перекрёстка или знака.', e: '—', x: 'Думают, что сигнал запрещён даже для предотвращения ДТП.' },
+  x_nostop: { m: 'Остановка и стоянка запрещены.', r: 'Не распространяется на маршрутный транспорт на остановке.', z: 'До ближайшего перекрёстка, на той стороне дороги, где установлен.', e: 'Высадить пассажира под этим знаком нельзя.', x: 'Путают со «Стоянка запрещена» (одна полоса).' },
+  x_nopark: { m: 'Стоянка запрещена; остановка разрешена.', r: 'Можно ненадолго остановиться для посадки/высадки.', z: 'До ближайшего перекрёстка, на той стороне дороги, где установлен.', e: 'Высадить пассажира — можно; оставить машину и уйти — нельзя.', x: 'Думают, что нельзя и останавливаться.' },
+  x_weight: { m: 'Нельзя ехать машинам с фактической массой больше указанной.', r: 'Смотрите на массу машины с грузом.', z: 'Перед участком (мост и т.п.).', e: '—', x: '—' },
+  x_height: { m: 'Нельзя ехать, если высота машины с грузом больше указанной.', r: 'Учитывайте груз на крыше.', z: 'Перед проездом под мостом, аркой.', e: '—', x: '—' },
+  x_end_all: { m: 'Конец зоны всех ограничений (обгон, скорость и т.п.).', r: 'Отменяет сразу несколько запрещающих знаков.', z: 'С места установки.', e: '—', x: '—' },
+  m_straight: { m: 'Разрешено только прямо.', r: 'Поворачивать и разворачиваться нельзя.', z: 'Перекрёсток, перед которым стоит знак.', e: '—', x: 'Думают, что разворот разрешён.' },
+  m_right: { m: 'Разрешено только направо.', r: '—', z: 'Перекрёсток, перед которым стоит знак.', e: '—', x: '—' },
+  m_left: { m: 'Разрешено только налево.', r: 'Разворот тоже разрешён.', z: 'Перекрёсток, перед которым стоит знак.', e: '—', x: 'Забывают, что можно развернуться.' },
+  m_straight_right: { m: 'Разрешено только прямо или направо.', r: 'Налево и разворот нельзя.', z: 'Перекрёсток.', e: '—', x: '—' },
+  m_round: { m: 'Круговое движение: по кольцу против часовой стрелки.', r: 'Приоритет определяют знаки перед въездом.', z: 'Перед въездом на кольцо.', e: '—', x: 'Путают с треугольным предупреждающим знаком.' },
+  m_keep_right: { m: 'Объезд препятствия только справа.', r: '—', z: 'Перед препятствием.', e: 'Островок безопасности — объезжаем справа.', x: '—' },
+  m_bike: { m: 'Дорожка только для велосипедистов.', r: 'Машинам двигаться нельзя.', z: '—', e: '—', x: '—' },
+  m_ped: { m: 'Дорожка только для пешеходов.', r: 'Машинам двигаться нельзя.', z: '—', e: '—', x: '—' },
+  m_minspeed: { m: 'Ехать нужно не медленнее указанной скорости.', r: 'Если ваша машина не может — выбирайте другую дорогу.', z: 'До знака отмены.', e: '—', x: 'Путают с ограничением максимальной скорости (красный круг).' },
+  i_ped: { m: 'Пешеходный переход.', r: 'Уступите пешеходам на нерегулируемом переходе. Остановка запрещена на переходе и ближе 5 м перед ним.', z: 'Ставят прямо на переходе, по обе стороны.', e: '—', x: 'Путают с треугольным предупреждающим знаком.' },
+  i_motorway: { m: 'Начало автомагистрали.', r: 'Скорость легковых до 140; запрещены разворот, задний ход, учебная езда, остановка вне площадок.', z: 'До знака «Конец автомагистрали».', e: '—', x: '—' },
+  i_living: { m: 'Жилая зона.', r: 'Скорость не более 20 км/ч, пешеходы имеют преимущество и могут ходить по всей ширине.', z: 'До знака «Конец жилой зоны».', e: 'Выезд из жилой зоны — уступить всем, как с прилегающей территории.', x: 'Забывают, что выезд из жилой зоны — как со двора.' },
+  i_oneway: { m: 'Дорога с односторонним движением.', r: 'Можно занимать любую полосу; остановка возможна и слева.', z: 'До знака «Конец дороги с односторонним движением».', e: '—', x: '—' },
+  i_bus: { m: 'Полоса для маршрутных транспортных средств.', r: 'Другим машинам по ней ехать и останавливаться нельзя.', z: 'Над полосой или справа.', e: '—', x: '—' },
+  i_parking: { m: 'Место стоянки.', r: 'Табличка может уточнять способ постановки и время.', z: '—', e: '—', x: '—' },
+  i_hump: { m: 'Искусственная неровность («лежачий полицейский»).', r: 'Снизьте скорость.', z: 'Над самой неровностью.', e: '—', x: 'Путают с треугольным знаком «Неровная дорога».' },
+  i_deadend: { m: 'Тупик — сквозного проезда нет.', r: '—', z: '—', e: '—', x: '—' },
+  i_city_white: { m: 'Начало населённого пункта, где действуют городские правила.', r: '60 км/ч, ограничения на звуковой сигнал и т.д.', z: 'До знака конца населённого пункта.', e: '—', x: 'Путают с синим знаком, который правила не меняет.' },
+  i_city_blue: { m: 'Название населённого пункта; городские правила не действуют.', r: 'Скорость — как вне населённого пункта.', z: '—', e: 'Легковая на обычной дороге — до 100 км/ч.', x: 'Думают, что нужно сбросить до 60.' },
+  s_hospital: { m: 'Больница.', r: 'Знак сервиса — информирует.', z: '—', e: '—', x: '—' },
+  s_fuel: { m: 'Автозаправочная станция.', r: 'Знак сервиса — информирует.', z: '—', e: '—', x: '—' },
+};
+
+const GROUP_NAMES = { warn: 'Предупреждающие', prior: 'Приоритета', ban: 'Запрещающие', must: 'Предписывающие', info: 'Информационные', serv: 'Сервиса' };
+
+const CARDS = [];
+for (const [id, s] of Object.entries(G.SIGNS)) {
+  const inf = SIGN_INFO[id] || {};
+  CARDS.push({ id: 'c_' + id, topic: 't3', kind: 'sign', sign: id, group: s.g, title: s.name, m: inf.m, r: inf.r, z: inf.z, e: inf.e, x: inf.x });
+}
+// дубли нужных знаков в другие модули
+const LINK = { t8: ['x_speed', 'x_speed_end', 'm_minspeed', 'i_city_white', 'i_city_blue'], t9: ['x_noovertake', 'x_end_all'], t10: ['x_nostop', 'x_nopark', 'i_parking'], t11: ['p_main', 'p_main_end', 'p_yield', 'p_stop', 'w_equal', 'w_minor', 'm_round'], t12: ['i_ped', 'w_ped', 'w_kids'], t13: ['w_rail_gate', 'w_rail_nogate', 'w_rail_plates'], t14: ['i_motorway'], t15: ['i_bus'], t6: ['x_noleft', 'x_nouturn', 'm_straight', 'm_left'] };
+for (const [t, ids] of Object.entries(LINK)) for (const id of ids) CARDS.push({ ...CARDS.find(c => c.sign === id), id: `c_${id}_${t}`, topic: t, dup: true });
+
+// разметка
+const MK = [
+  ['solid', 'Сплошная линия', 'Пересекать и наезжать нельзя.', 'Разделяет встречные потоки или обозначает край проезжей части.', 'Обгон через сплошную — грубое нарушение.'],
+  ['double', 'Двойная сплошная', 'Пересекать нельзя.', 'На дорогах с четырьмя и более полосами.', 'Разворачиваться через двойную сплошную нельзя.'],
+  ['dashed', 'Прерывистая линия', 'Пересекать можно с обеих сторон.', 'Разделяет полосы.', '—'],
+  ['combo', 'Сплошная + прерывистая', 'Пересекать можно только со стороны прерывистой.', 'Со стороны сплошной — только чтобы вернуться после обгона или объезда.', 'Путают, с какой стороны можно пересекать.'],
+  ['warn', 'Частая прерывистая', 'Предупреждает о приближении к сплошной.', 'Обгон лучше не начинать.', '—'],
+  ['stop', 'Стоп-линия', 'Место остановки при запрещающем сигнале или знаке STOP.', 'Если её нет — у знака/светофора, не мешая пешеходам.', '—'],
+  ['zebra', '«Зебра»', 'Пешеходный переход.', 'Остановка на переходе и ближе 5 м перед ним запрещена.', '—'],
+  ['yield', 'Треугольники', 'Место, где нужно уступить дорогу.', 'Дублируют знак «Уступите дорогу».', '—'],
+  ['zigzag', 'Жёлтый зигзаг', 'Место остановки маршрутного транспорта.', 'Стоять и останавливаться там нельзя.', '—'],
+  ['yellow', 'Жёлтая разметка', 'Временная разметка.', 'Если противоречит белой — главнее жёлтая.', 'Едут по белой разметке на ремонтируемом участке.'],
+];
+for (const [k, t, m, r, x] of MK) CARDS.push({ id: 'c_mk_' + k, topic: 't4', kind: 'mark', mark: k, title: t, m, r, x });
+
+// светофор и регулировщик
+const TL = [
+  ['green', 'Зелёный сигнал', 'Движение разрешено.', 'Пропустите тех, кто заканчивает проезд, и пешеходов на переходе.', 'Мигающий зелёный — время заканчивается.'],
+  ['yellow', 'Жёлтый сигнал', 'Движение запрещено.', 'Можно проехать, если остановиться можно только экстренным торможением.', 'Думают, что жёлтый — «успей проскочить».'],
+  ['red', 'Красный сигнал', 'Движение запрещено.', 'Остановка у стоп-линии.', '—'],
+  ['red yellow', 'Красный + жёлтый', 'Движение запрещено; скоро загорится зелёный.', 'Трогаться ещё нельзя.', 'Трогаются, не дожидаясь зелёного.'],
+];
+for (const [k, t, m, r, x] of TL) CARDS.push({ id: 'c_tl_' + k.replace(' ', '_'), topic: 't5', kind: 'tl', tl: k, title: t, m, r, x });
+const RG = [
+  ['side', 'Руки в стороны или опущены', 'С боков — прямо и направо (трамвай — прямо); пешеходы переходят. С груди и спины — стоп.', '«Грудь или спина — для тебя стена».', 'Думают, что с боков можно и налево.'],
+  ['forward', 'Правая рука вперёд', 'С левого бока — во все стороны; с груди — только направо; с правого бока и спины — стоп. Пешеходы — за спиной.', '«Палка смотрит в рот — делай правый поворот; смотрит влево — поезжай как королева».', 'Путают «со стороны груди» — там только направо.'],
+  ['up', 'Рука поднята вверх', 'Движение всем запрещено, кроме тех, кто не успевает остановиться.', 'Как жёлтый сигнал светофора.', 'Думают, что можно продолжать движение.'],
+];
+for (const [k, t, m, r, x] of RG) CARDS.push({ id: 'c_rg_' + k, topic: 't5', kind: 'reg', reg: k, title: t, m, r, x });
+
+// карточки-понятия (лицевая сторона — вопрос текстом)
+const TERMS = [
+  ['t1', 'Обгон', 'Опережение с выездом из своей полосы и возвращением обратно.', 'Опережение в своей полосе — не обгон.', 'Называют обгоном любое опережение.'],
+  ['t1', 'Прилегающая территория', 'Двор, АЗС, парковка, жилой массив.', 'Выезд оттуда — не перекрёсток: уступаете всем.', 'Считают выезд со двора перекрёстком с «помехой справа».'],
+  ['t1', 'Остановка или стоянка?', 'Высадить пассажира — остановка; ждать его — стоянка.', 'Остановка — короткое прекращение движения, стоянка — дольше и не для посадки.', '—'],
+  ['t1', 'Недостаточная видимость', 'Видимость дороги менее 300 м (туман, дождь, снег, сумерки).', 'Включайте ближний свет и снижайте скорость.', '—'],
+  ['t1', 'Уступить дорогу', 'Не начинать и не продолжать движение, если из-за вас другой изменит скорость или направление.', '—', '—'],
+  ['t2', 'Документы водителя', 'Удостоверение, документ о регистрации ТС, полис страхования ответственности.', '—', '—'],
+  ['t2', 'Синий маячок + сирена', 'Обязательно уступить дорогу.', 'Только маячок без сирены преимущества не даёт.', '—'],
+  ['t2', 'Оранжевый маячок', 'Преимущества не даёт.', 'Предупреждает об опасности.', 'Уступают ему как спецмашине.'],
+  ['t6', 'Перестраиваются двое', 'Уступает тот, у кого другой справа.', '—', '—'],
+  ['t6', 'Где нельзя развернуться', 'Переход, тоннель, мост и под ним, переезд, остановка маршрутного ТС, видимость < 100 м.', '—', '—'],
+  ['t7', '4 полосы, двустороннее', 'Выезжать на встречную нельзя.', '—', '—'],
+  ['t8', 'Город / грузовик / двор', '60 / 50 / 20 км/ч.', 'Знак 3.24 в городе — максимум 90.', '—'],
+  ['t8', 'Легковая за городом', '140 магистраль / 110 с разд. полосой / 100 остальные.', '—', 'Отвечают 110 для дороги без разделительной полосы.'],
+  ['t8', 'Буксировка / люди в кузове', '50 / 60 км/ч.', '—', 'Путают местами.'],
+  ['t9', 'Обгон у переезда', 'Запрещён на переезде и ближе 100 м перед ним.', '—', '—'],
+  ['t9', 'Узкий крутой спуск', 'Уступает тот, кто едет вниз.', '—', '—'],
+  ['t10', 'Остановка у перехода', 'Запрещена на переходе и ближе 5 м перед ним.', '—', '—'],
+  ['t10', 'Остановка у автобусной остановки', 'Запрещена ближе 15 м.', '—', '—'],
+  ['t10', 'Стоянка у переезда', 'Запрещена ближе 50 м.', '—', '—'],
+  ['t11', 'Алгоритм перекрёстка', 'Регулировщик → светофор → знаки → помеха справа.', '—', '—'],
+  ['t11', 'Трамвай на равнозначном', 'Едет первым независимо от направления.', '—', '—'],
+  ['t11', 'Поворот налево', 'Уступить встречным, которые едут прямо и направо.', '—', '—'],
+  ['t12', 'Пешеход на нерегулируемом переходе', 'Уступить.', '—', '—'],
+  ['t12', 'Пешеходы к автобусу', 'Уступить идущим к стоящему маршрутному ТС или от него со стороны дверей.', '—', '—'],
+  ['t13', 'Остановка перед переездом', 'У стоп-линии/знака; иначе 5 м до шлагбаума; иначе 10 м до рельса.', '—', '—'],
+  ['t13', 'Сигнал общей тревоги', 'Один длинный и три коротких.', '—', '—'],
+  ['t14', 'Запрещено на магистрали', 'Учебная езда, разворот, задний ход, остановка вне площадок, пешеходы, велосипеды.', '—', '—'],
+  ['t15', 'Полоса для автобусов', 'Другим машинам ехать по ней нельзя.', '—', '—'],
+  ['t16', 'Дети до 12 лет', 'Детское удерживающее устройство; спереди — только оно.', '—', '—'],
+  ['t16', 'Трос: расстояние', 'Гибкая 4–6 м, жёсткая до 4 м.', '—', '—'],
+  ['t17', 'Знак аварийной остановки', '15 м в городе, 30 м за городом.', '—', 'Путают 15 и 30.'],
+  ['t17', 'Номера служб', '112 — единый; 101, 102, 103.', '—', '—'],
+  ['t18', 'Занос задней оси', 'Руль в сторону заноса, без резкого торможения.', '—', '—'],
+  ['t18', 'Скорость ×2', 'Тормозной путь примерно ×4.', '—', '—'],
+];
+TERMS.forEach(([t, title, m, r, x], i) => CARDS.push({ id: 'c_term_' + i, topic: t, kind: 'term', title, m, r, x }));
+
+/* ===== Тренировочные вопросы (составлены по ПДД РК; не официальный банк СпецЦОНа) =====
+   a — индекс правильного ответа или массив индексов (несколько правильных);
+   w — почему каждый вариант верен/неверен; sit — ситуационный вопрос «кто первым»; chk — норма требует сверки с ПДД РК */
+const C1 = '#2a6fdb', C2 = '#e4572e', C3 = '#18a07a', C4 = '#8e44ad';
+const Q = [
+// ---- t1 Термины
+{ id: 'q1', t: 't1', q: 'Вы едете быстрее соседней машины в своей полосе, не меняя полосы. Как это называется?', o: ['Обгон', 'Опережение', 'Перестроение'], a: 1, w: ['Обгон связан с выездом из своей полосы.', 'Верно: опережение — движение быстрее попутного ТС без смены полосы.', 'Перестроение — это смена полосы.'], ex: 'Опережение не требует выезда из полосы, поэтому знак «Обгон запрещён» его не запрещает.' },
+{ id: 'q2', t: 't1', q: 'Выезд с АЗС на дорогу — это перекрёсток?', o: ['Да, равнозначный', 'Да, но вы на главной', 'Нет, это выезд с прилегающей территории'], a: 2, w: ['Выезды с прилегающих территорий перекрёстками не считаются.', 'Наоборот: дорога главная по отношению к выезду.', 'Верно.'], ex: 'При выезде с прилегающей территории вы уступаете всем, кто едет по дороге, и пешеходам.' },
+{ id: 'q3', t: 't1', q: 'Вы остановились, чтобы высадить пассажира. Это:', o: ['Стоянка', 'Остановка', 'Вынужденная остановка'], a: 1, w: ['Стоянка не связана с посадкой и высадкой.', 'Верно: прекращение движения для посадки и высадки — остановка.', 'Вынужденная — из-за неисправности, груза, состояния водителя или пассажира.'], ex: 'Поэтому под знаком «Стоянка запрещена» высадить пассажира можно.' },
+{ id: 'q4', t: 't1', q: 'Какая дорога главная по отношению к грунтовой при отсутствии знаков?', o: ['Дорога с твёрдым покрытием', 'Та, что шире', 'Никакая, дороги равнозначны'], a: 0, w: ['Верно: дорога с твёрдым покрытием главная по отношению к грунтовой.', 'Ширина роли не играет.', 'Неверно: покрытие определяет главную.'], ex: 'Если же покрытие не видно (снег, грязь) и знаков нет — считайте, что вы на второстепенной.' },
+{ id: 'q5', t: 't1', q: 'Что означает «уступить дорогу»?', o: ['Обязательно остановиться', 'Не создавать ситуацию, при которой другой вынужден изменить скорость или направление', 'Включить аварийную сигнализацию'], a: 1, w: ['Остановка не обязательна, если никому не мешаете.', 'Верно.', 'Аварийка тут ни при чём.'], ex: 'Остановка обязательна только при знаке STOP или запрещающем сигнале.' },
+{ id: 'q6', t: 't1', q: 'Видимость дороги в тумане — 200 м. Это условия:', o: ['Недостаточной видимости', 'Тёмного времени суток', 'Нормальной видимости'], a: 0, w: ['Верно: меньше 300 м — недостаточная видимость.', 'Тёмное время — от конца вечерних до начала утренних сумерек.', 'Нет, ниже порога 300 м.'], ex: 'В таких условиях нужен ближний свет (или противотуманные фары) и пониженная скорость.', chk: true },
+
+// ---- t2 Обязанности
+{ id: 'q7', t: 't2', q: 'Какой маячок обязывает уступить дорогу?', img: null, o: ['Синий проблесковый маячок вместе со специальным звуковым сигналом', 'Оранжевый маячок', 'Синий маячок без звукового сигнала'], a: 0, w: ['Верно: нужны и маячок, и сирена.', 'Оранжевый маячок преимущества не даёт.', 'Без сирены преимущества нет.'], ex: 'ПДД РК, гл. 6: при приближении ТС с синим маячком и специальным звуковым сигналом водители обязаны уступить дорогу.' },
+{ id: 'q8', t: 't2', q: 'Как перевозить ребёнка 8 лет на переднем сиденье легковой?', o: ['Пристегнуть штатным ремнём', 'Только в детском удерживающем устройстве', 'На руках у взрослого'], a: 1, w: ['Для детей до 12 лет этого недостаточно.', 'Верно: спереди — только в детском удерживающем устройстве.', 'На руках перевозить нельзя.'], ex: 'Сзади допускаются и иные средства, позволяющие пристегнуть ребёнка штатными ремнями.' },
+{ id: 'q9', t: 't2', q: 'Какие световые приборы включают днём во время движения?', o: ['Габаритные огни', 'Ближний свет или дневные ходовые огни', 'Противотуманные фары или ничего'], a: 1, w: ['Габариты днём не обозначают машину.', 'Верно: ПДД РК, гл. 19.', 'Неверно.'], ex: 'Правило действует и в городе, и за городом.' },
+{ id: 'q10', t: 't2', q: 'Кому можно передать управление машиной?', o: ['Любому взрослому пассажиру', 'Человеку с удостоверением нужной категории, не находящемуся в состоянии опьянения', 'Тому, кто «умеет ездить»'], a: 1, w: ['Нужны права и трезвость.', 'Верно.', 'Умение без удостоверения не даёт права управлять (кроме учебной езды с инструктором).'], ex: 'Исключение — учебная езда с инструктором.' },
+{ id: 'q11', t: 't2', q: 'Мотоциклист обязан:', o: ['Ехать в застёгнутом мотошлеме и не перевозить пассажира без шлема', 'Надевать шлем только за городом', 'Шлем не обязателен'], a: 0, w: ['Верно.', 'Шлем обязателен всегда.', 'Неверно.'], ex: 'То же правило — для мопедов.' },
+
+// ---- t3 Знаки
+{ id: 'q12', t: 't3', q: 'Что означает этот знак?', img: { sign: 'p_yield' }, o: ['Остановка обязательна', 'Уступите дорогу', 'Главная дорога'], a: 1, w: ['Обязательная остановка — знак STOP.', 'Верно.', 'Главная — жёлтый ромб.'], ex: 'Останавливаться при этом знаке не обязательно, если вы никому не мешаете.' },
+{ id: 'q13', t: 't3', q: 'Перекрёсток пустой, всё видно. Нужно ли остановиться?', img: { sign: 'p_stop' }, o: ['Нет, если никого нет', 'Да, остановка обязательна всегда', 'Только ночью'], a: 1, w: ['При STOP остановка обязательна даже на пустой дороге.', 'Верно.', 'Время суток роли не играет.'], ex: 'Останавливаются у стоп-линии, а если её нет — у края пересекаемой проезжей части.' },
+{ id: 'q14', t: 't3', q: 'Можно ли при этом знаке развернуться на перекрёстке?', img: { sign: 'x_noleft' }, o: ['Да', 'Нет', 'Только вне населённого пункта'], a: 0, w: ['Верно: запрет поворота налево не запрещает разворот.', 'Разворот разрешён.', 'Нет такого условия.'], ex: 'А знак «Разворот запрещён», наоборот, не запрещает поворот налево.' },
+{ id: 'q15', t: 't3', q: 'Можно ли при этом знаке остановиться, чтобы высадить пассажира?', img: { sign: 'x_nopark' }, o: ['Да', 'Нет'], a: 0, w: ['Верно: запрещена стоянка, а не остановка.', 'Это был бы знак с крестом — «Остановка запрещена».'], ex: 'Крест — «не стой ни секунды», одна полоса — «ненадолго можно».' },
+{ id: 'q16', t: 't3', q: 'Где заканчивается действие этого знака?', img: { sign: 'x_noovertake' }, o: ['Через 1 км', 'На ближайшем перекрёстке за знаком', 'Только у знака «Конец зоны запрещения обгона»'], a: 1, w: ['Нет такого правила.', 'Верно (если зону не уточняет табличка).', 'Не только: перекрёсток тоже прекращает действие.'], ex: 'В населённом пункте без перекрёстков — до конца населённого пункта.', chk: true },
+{ id: 'q17', t: 't3', q: 'Какие ТС можно обгонять под этим знаком?', img: { sign: 'x_noovertake' }, o: ['Мопеды', 'Двухколёсные мотоциклы без коляски', 'Легковые автомобили', 'Тихоходные транспортные средства'], a: [0, 1, 3], w: ['Верно.', 'Верно.', 'Нет — легковые обгонять нельзя.', 'Верно.'], ex: 'Также можно обгонять гужевые повозки.', chk: true },
+{ id: 'q18', t: 't3', q: 'Что означает знак?', img: { sign: 'i_city_blue', wide: true }, o: ['Начало населённого пункта, скорость 60', 'Название населённого пункта; городские правила не действуют', 'Конец населённого пункта'], a: 1, w: ['Это был бы знак на белом фоне.', 'Верно.', 'Конец обозначается перечёркнутым знаком.'], ex: 'Легковая может ехать как за городом — до 100 км/ч на обычной дороге.' },
+{ id: 'q19', t: 't3', q: 'На каком расстоянии ставят предупреждающий знак вне населённого пункта?', img: { sign: 'w_turn' }, o: ['50–100 м', '150–300 м', 'Непосредственно у опасного места'], a: 1, w: ['Это расстояние для населённого пункта.', 'Верно.', 'Нет, заранее.'], ex: 'Чтобы водитель успел снизить скорость.', chk: true },
+{ id: 'q20', t: 't3', q: 'Это знак:', img: { sign: 'w_ped' }, o: ['Пешеходный переход — стоит прямо на переходе', 'Предупреждает, что впереди пешеходный переход', 'Пешеходная дорожка'], a: 1, w: ['На самом переходе ставят синий квадратный знак.', 'Верно: треугольник — предупреждение.', 'Пешеходная дорожка — синий круг.'], ex: 'Форма подсказывает: треугольник — «осторожно, впереди».' },
+{ id: 'q21', t: 't3', q: 'Что означает знак?', img: { sign: 'x_noentry' }, o: ['Движение запрещено', 'Въезд запрещён', 'Остановка запрещена'], a: 1, w: ['«Движение запрещено» — пустой белый круг с красной каймой.', 'Верно.', '«Остановка запрещена» — синий круг с красным крестом.'], ex: 'Знак не распространяется на маршрутный транспорт.' },
+{ id: 'q22', t: 't3', q: 'Знак «Главная дорога» действует:', img: { sign: 'p_main' }, o: ['До ближайшего перекрёстка', 'До знака «Конец главной дороги»', 'Один километр'], a: 1, w: ['Нет, он действует на всём протяжении.', 'Верно.', 'Нет такого правила.'], ex: 'На регулируемом перекрёстке при работающем светофоре знаки приоритета не действуют.' },
+{ id: 'q23', t: 't3', q: 'Какой знак обязывает ехать не медленнее указанной скорости?', o: ['Красный круг с цифрой', 'Синий круг с цифрой', 'Синий квадрат с цифрой'], a: 1, w: ['Это ограничение максимальной скорости.', 'Верно: «Ограничение минимальной скорости».', 'Такого знака нет.'], ex: 'Синий круг — «делай так».' },
+{ id: 'q24', t: 't3', q: 'Табличка под знаком действует:', o: ['Самостоятельно', 'Только вместе со своим знаком', 'Только ночью'], a: 1, w: ['Таблички не применяются отдельно.', 'Верно.', 'Нет.'], ex: 'Табличка уточняет расстояние, зону, время или вид транспорта.' },
+
+// ---- t4 Разметка
+{ id: 'q25', t: 't4', q: 'Можно ли начать обгон, если с вашей стороны прерывистая линия?', img: { mark: 'combo' }, o: ['Да', 'Нет', 'Только на мотоцикле'], a: 0, w: ['Верно: пересекать можно со стороны прерывистой.', 'Со стороны прерывистой можно.', 'Нет такого условия.'], ex: 'Со стороны сплошной — только чтобы вернуться после обгона или объезда.' },
+{ id: 'q26', t: 't4', q: 'Белая разметка противоречит временной жёлтой. Чем руководствоваться?', img: { mark: 'yellow' }, o: ['Белой', 'Жёлтой', 'Любой'], a: 1, w: ['Временная главнее постоянной.', 'Верно.', 'Нет.'], ex: 'Жёлтая разметка появляется на участках ремонта.' },
+{ id: 'q27', t: 't4', q: 'Что означает эта линия?', img: { mark: 'warn' }, o: ['Пересекать нельзя', 'Предупреждает о приближении к сплошной', 'Место остановки автобуса'], a: 1, w: ['Её можно пересекать.', 'Верно.', 'Остановку автобуса обозначает жёлтый зигзаг.'], ex: 'Если её видите — обгон лучше не начинать.' },
+{ id: 'q28', t: 't4', q: 'Можно ли развернуться через двойную сплошную?', img: { mark: 'double' }, o: ['Да, если нет встречных', 'Нет'], a: 1, w: ['Пересекать сплошную нельзя ни при каких условиях.', 'Верно.'], ex: '«Сплошная — стена, прерывистая — дверь».' },
+{ id: 'q29', t: 't4', q: 'Можно ли остановиться у жёлтой зигзагообразной линии?', img: { mark: 'zigzag' }, o: ['Да, для высадки пассажира', 'Нет, это место остановки маршрутного транспорта'], a: 1, w: ['Даже ненадолго нельзя.', 'Верно.'], ex: 'Остановка ближе 15 м от остановки маршрутного ТС тоже запрещена.', chk: true },
+
+// ---- t5 Светофор и регулировщик
+{ id: 'q30', t: 't5', q: 'Горит зелёный, но регулировщик стоит к вам грудью с руками в стороны. Ваши действия?', img: { reg: 'side' }, o: ['Ехать по зелёному', 'Остановиться', 'Ехать только направо'], a: 1, w: ['Регулировщик главнее светофора.', 'Верно: со стороны груди и спины — стоп.', 'Направо — только при вытянутой вперёд правой руке, со стороны груди.'], ex: '«Грудь или спина — для тебя стена».' },
+{ id: 'q31', t: 't5', q: 'Регулировщик вытянул правую руку вперёд и стоит к вам левым боком. Куда можно ехать?', img: { reg: 'forward' }, o: ['Только направо', 'Во всех направлениях', 'Никуда'], a: 1, w: ['Только направо — со стороны груди.', 'Верно.', 'Стоп — со стороны правого бока и спины.'], ex: '«Палка смотрит влево — поезжай как королева».' },
+{ id: 'q32', t: 't5', q: 'Регулировщик вытянул правую руку вперёд и стоит к вам грудью. Куда можно?', img: { reg: 'forward' }, o: ['Прямо и направо', 'Только направо', 'Только налево'], a: 1, w: ['Нет, прямо нельзя.', 'Верно.', 'Нет.'], ex: '«Палка смотрит в рот — делай правый поворот».' },
+{ id: 'q33', t: 't5', q: 'Загорелся жёлтый, остановиться можно только резким (экстренным) торможением. Как быть?', img: { tl: 'yellow' }, o: ['Тормозить экстренно', 'Продолжить движение', 'Сдать назад'], a: 1, w: ['Правила разрешают не применять экстренное торможение.', 'Верно.', 'Задний ход на перекрёстке запрещён.'], ex: 'В остальных случаях жёлтый запрещает движение.' },
+{ id: 'q34', t: 't5', q: 'Светофор мигает жёлтым. Перекрёсток считается:', img: { tl: 'yellow' }, o: ['Регулируемым', 'Нерегулируемым — едем по знакам', 'Закрытым'], a: 1, w: ['Мигающий жёлтый не регулирует.', 'Верно.', 'Нет.'], ex: 'Если знаков нет — правило «помеха справа».' },
+{ id: 'q35', t: 't5', q: 'Что важнее: сигнал светофора или знак «Главная дорога»?', o: ['Знак', 'Сигнал светофора'], a: 1, w: ['Знаки приоритета не действуют при работающем светофоре.', 'Верно.'], ex: 'Порядок: регулировщик → светофор → знаки → разметка.' },
+{ id: 'q36', t: 't5', q: 'Горит красный вместе с жёлтым. Можно трогаться?', img: { tl: 'red yellow' }, o: ['Да', 'Нет, ждать зелёного'], a: 1, w: ['Сочетание красного и жёлтого запрещает движение.', 'Верно.'], ex: 'Оно лишь предупреждает, что скоро загорится зелёный.' },
+
+// ---- t6 Манёвры
+{ id: 'q37', t: 't6', sit: true, q: 'Обе машины одновременно перестраиваются. Кто уступает?', img: { lanes: { cars: [{ id: 'А', color: C1, x: 70, y: 62, to: 118, blink: 'right' }, { id: 'Б', color: C2, x: 70, y: 118, to: 62, blink: 'left' }] } }, o: ['А', 'Б', 'Кто медленнее'], a: 0, w: ['Верно: для А машина Б справа — А уступает.', 'Для Б машина А слева.', 'Скорость роли не играет.'], ex: 'При одновременном перестроении уступает тот, у кого другой справа.' },
+{ id: 'q38', t: 't6', q: 'Вы выезжаете со двора. Кому уступить?', o: ['Только машинам справа', 'Всем на дороге и пешеходам', 'Никому, если включён поворотник'], a: 1, w: ['Не только справа.', 'Верно.', 'Поворотник не даёт преимущества.'], ex: 'Выезд с прилегающей территории — не перекрёсток.' },
+{ id: 'q39', t: 't6', q: 'Где запрещён разворот?', o: ['На пешеходном переходе', 'На мосту', 'На перекрёстке с прерывистой разметкой', 'Там, где видимость менее 100 м'], a: [0, 1, 3], w: ['Верно.', 'Верно.', 'Нет, на перекрёстке разворот разрешён, если нет запрета.', 'Верно.'], ex: 'А также в тоннелях, на ж/д переездах, у остановок маршрутного транспорта.' },
+{ id: 'q40', t: 't6', q: 'Можно ли сдавать задним ходом на перекрёстке?', o: ['Да, если никому не мешаете', 'Нет'], a: 1, w: ['На перекрёстке задний ход запрещён.', 'Верно.'], ex: 'Также нельзя на переходах, мостах, в тоннелях, на переездах и автомагистрали.' },
+{ id: 'q41', t: 't6', q: 'Из какого положения поворачивают налево?', o: ['Из крайнего левого положения на проезжей части этого направления', 'Из любой полосы', 'Из крайнего правого'], a: 0, w: ['Верно.', 'Нет.', 'Из крайнего правого — направо.'], ex: 'Если на перекрёстке разметка разрешает поворот из нескольких полос — по разметке.' },
+{ id: 'q42', t: 't6', q: 'Включённый поворотник даёт преимущество?', o: ['Да', 'Нет'], a: 1, w: ['Сигнал не даёт преимущества.', 'Верно.'], ex: 'Сначала убедитесь, что никому не мешаете.' },
+
+// ---- t7 Расположение
+{ id: 'q43', t: 't7', q: 'Дорога с двусторонним движением, по 2 полосы в каждую сторону. Можно выехать на встречную для обгона?', o: ['Да', 'Нет'], a: 1, w: ['При двух и более полосах для каждого направления выезд на встречную запрещён.', 'Верно.'], ex: 'Обгоняют по своим полосам.' },
+{ id: 'q44', t: 't7', q: 'Можно ли ехать по обочине, чтобы объехать пробку?', o: ['Да', 'Нет'], a: 1, w: ['Движение по обочинам запрещено.', 'Верно.'], ex: '—' },
+{ id: 'q45', t: 't7', q: 'Какую дистанцию держать до впереди идущего?', o: ['Не менее 5 м', 'Такую, чтобы успеть остановиться, если он резко затормозит', 'Не менее длины своей машины'], a: 1, w: ['Конкретной цифры ПДД не задают.', 'Верно.', 'Нет.'], ex: 'Практическое правило — «две секунды».' },
+
+// ---- t8 Скорость
+{ id: 'q46', t: 't8', q: 'Максимальная скорость легковой на автомагистрали?', o: ['110 км/ч', '130 км/ч', '140 км/ч'], a: 2, w: ['Это дорога с разделительной полосой.', 'Такой нормы в ПДД РК нет.', 'Верно (если знак 3.24 не ограничивает меньше).'], ex: 'ПДД РК, п. 74.' },
+{ id: 'q47', t: 't8', q: 'Легковая вне населённого пункта, дорога без разделительной полосы. Максимум?', o: ['90 км/ч', '100 км/ч', '110 км/ч'], a: 1, w: ['Это для второй группы.', 'Верно.', 'Только на дороге с разделительной полосой.'], ex: 'Разделительная полоса добавляет +10.' },
+{ id: 'q48', t: 't8', q: 'Грузовой автомобиль в населённом пункте (без знаков). Максимум?', o: ['40', '50', '60'], a: 1, w: ['Нет.', 'Верно: с 23.11.2025.', 'Это для легковых.'], ex: 'ПДД РК, п. 73.' },
+{ id: 'q49', t: 't8', q: 'Легковая с прицепом на дороге с разделительной полосой. Максимум?', o: ['80', '90', '100'], a: 0, w: ['Верно: третья группа.', 'Это магистраль для третьей группы.', 'Это вторая группа.'], ex: 'Прицеп переводит легковую в самую медленную группу: 90 / 80 / 70.' },
+{ id: 'q50', t: 't8', q: 'Микроавтобус на автомагистрали. Максимум?', o: ['90', '110', '140'], a: 1, w: ['Это третья группа.', 'Верно.', 'Только для легковых и мотоциклов.'], ex: 'Вторая группа: 110 / 100 / 90.' },
+{ id: 'q51', t: 't8', q: 'Максимальная скорость при буксировке?', o: ['40', '50', '60'], a: 1, w: ['Нет.', 'Верно: п. 75.', '60 — при перевозке людей в кузове.'], ex: '—' },
+{ id: 'q52', t: 't8', q: 'Скорость в жилой зоне?', o: ['10', '20', '30'], a: 1, w: ['Нет.', 'Верно.', 'Нет.'], ex: 'Пешеходы там имеют преимущество.' },
+{ id: 'q53', t: 't8', q: 'До какой скорости в городе можно поднять ограничение знаком 3.24?', img: { sign: 'x_speed', arg: 80 }, o: ['80', '90', '110'], a: 1, w: ['Можно и выше.', 'Верно: п. 73.', 'Нет.'], ex: '—' },
+{ id: 'q54', t: 't8', q: 'Автобус, перевозящий группу детей, на обычной загородной дороге. Максимум?', o: ['70', '80', '90'], a: 0, w: ['Верно.', 'Это с разделительной полосой.', 'Это на магистрали.'], ex: 'Третья группа: 90 / 80 / 70.' },
+{ id: 'q55', t: 't8', q: 'Знак 40 стоит за городом. Сколько можно легковой?', img: { sign: 'x_speed', arg: 40 }, o: ['40', '100', '60'], a: 0, w: ['Верно: знак действует, даже если ПДД разрешают больше.', 'Знак ограничивает.', 'Нет.'], ex: 'До ближайшего перекрёстка или знака отмены.' },
+
+// ---- t9 Обгон
+{ id: 'q56', t: 't9', q: 'Машина впереди включила левый поворотник. Можно её обогнать слева?', img: { lanes: { cars: [{ id: 'А', color: C1, x: 60, y: 118 }, { id: 'Б', color: C2, x: 150, y: 118, blink: 'left' }] } }, o: ['Да', 'Нет'], a: 1, w: ['Обгон запрещён.', 'Верно.'], ex: 'Обгон запрещён, если впереди идущий по той же полосе подал сигнал поворота налево.' },
+{ id: 'q57', t: 't9', q: 'За сколько метров до ж/д переезда запрещён обгон?', o: ['50 м', '100 м', '150 м'], a: 1, w: ['50 м — запрет стоянки.', 'Верно.', 'Нет.'], ex: '—' },
+{ id: 'q58', t: 't9', q: 'Где запрещён обгон?', o: ['На мосту', 'В тоннеле', 'В конце подъёма', 'На прямом участке с прерывистой разметкой'], a: [0, 1, 2], w: ['Верно.', 'Верно.', 'Верно.', 'Там обгон разрешён, если нет других запретов.'], ex: 'Плюс опасные повороты и участки с ограниченной видимостью.' },
+{ id: 'q59', t: 't9', q: 'Вас обгоняют. Можно прибавить скорость?', o: ['Да', 'Нет'], a: 1, w: ['Мешать обгону запрещено.', 'Верно.'], ex: '—' },
+{ id: 'q60', t: 't9', q: 'Узкий крутой спуск, знаков нет. Вы едете вниз, навстречу поднимается машина. Кто уступает?', o: ['Вы', 'Встречный'], a: 0, w: ['Верно: уступает тот, кто едет на спуск.', 'Наоборот.'], ex: 'Тому, кто едет вверх, тяжелее тронуться снова.' },
+{ id: 'q61', t: 't9', q: 'Можно ли обгонять на пешеходном переходе, где есть пешеходы?', o: ['Да', 'Нет'], a: 1, w: ['Запрещено.', 'Верно.'], ex: 'ПДД РК, гл. 11.' },
+
+// ---- t10 Остановка и стоянка
+{ id: 'q62', t: 't10', q: 'Ближе скольких метров до пешеходного перехода запрещена остановка?', o: ['3 м', '5 м', '15 м'], a: 1, w: ['Нет.', 'Верно.', '15 м — до остановки маршрутного ТС.'], ex: '—', chk: true },
+{ id: 'q63', t: 't10', q: 'Ближе скольких метров от остановки маршрутного транспорта запрещена остановка?', o: ['5 м', '15 м', '50 м'], a: 1, w: ['5 м — переход и перекрёсток.', 'Верно.', '50 м — стоянка у переезда.'], ex: '—', chk: true },
+{ id: 'q64', t: 't10', q: 'Ближе скольких метров от ж/д переезда запрещена стоянка?', o: ['15 м', '30 м', '50 м'], a: 2, w: ['Нет.', 'Нет.', 'Верно.'], ex: 'ПДД РК, гл. 12.' },
+{ id: 'q65', t: 't10', q: 'Можно ли остановиться на мосту?', o: ['Да, ненадолго', 'Нет'], a: 1, w: ['Остановка на мостах, эстакадах и в тоннелях запрещена.', 'Верно.'], ex: '—' },
+{ id: 'q66', t: 't10', q: 'Под знаком можно высадить пассажира?', img: { sign: 'x_nostop' }, o: ['Да', 'Нет'], a: 1, w: ['Запрещена и остановка.', 'Верно.'], ex: 'Крест — «не стой ни секунды».' },
+{ id: 'q67', t: 't10', q: 'Стоянка вне населённого пункта на проезжей части главной дороги (знак 2.1):', img: { sign: 'p_main' }, o: ['Разрешена', 'Запрещена'], a: 1, w: ['Запрещена.', 'Верно: ПДД РК, гл. 12.'], ex: '—' },
+
+// ---- t11 Перекрёстки
+{ id: 'q68', t: 't11', sit: true, q: 'Равнозначный перекрёсток. Кто проедет первым?', img: { scene: { cars: [{ id: 'А', color: C1, from: 'S', move: 'straight' }, { id: 'Б', color: C2, from: 'W', move: 'straight' }] } }, o: ['А', 'Б'], a: 0, w: ['Верно: для Б машина А справа, Б уступает.', 'Б — помеха слева для А.'], ex: 'Шаг 1: знаков и светофора нет → равнозначный. Шаг 2: у кого помеха справа? У Б (это А). Шаг 3: Б уступает, А едет первым.' },
+{ id: 'q69', t: 't11', sit: true, q: 'Равнозначный перекрёсток. Кто первым?', img: { scene: { cars: [{ id: 'А', color: C1, from: 'S', move: 'left', blink: true }, { id: 'Б', color: C2, from: 'N', move: 'straight' }] } }, o: ['А', 'Б'], a: 1, w: ['Поворачивающий налево уступает встречным.', 'Верно.'], ex: 'При повороте налево уступите встречным, которые едут прямо и направо.' },
+{ id: 'q70', t: 't11', sit: true, q: 'Равнозначный перекрёсток, три машины. В каком порядке проедут?', img: { scene: { cars: [{ id: 'А', color: C1, from: 'S', move: 'straight' }, { id: 'Б', color: C2, from: 'E', move: 'straight' }, { id: 'В', color: C3, from: 'W', move: 'straight' }] } }, o: ['А, Б, В', 'Б, А, В', 'В, А, Б'], a: 1, w: ['А уступает Б (Б у него справа).', 'Верно.', 'В уступает А (А у него справа).'], ex: 'У Б справа никого нет — едет первым. Затем А (справа был только Б). Последним В.' },
+{ id: 'q71', t: 't11', sit: true, q: 'Главная дорога — вертикальная. Кто первым?', img: { scene: { main: ['N', 'S'], signs: { N: 'p_main', S: 'p_main', W: 'p_yield', E: 'p_yield' }, cars: [{ id: 'А', color: C1, from: 'W', move: 'straight' }, { id: 'Б', color: C2, from: 'N', move: 'left', blink: true }] } }, o: ['А', 'Б'], a: 1, w: ['А на второстепенной — уступает.', 'Верно: Б на главной.'], ex: 'Неравнозначный перекрёсток: со второстепенной уступают всем на главной, куда бы те ни ехали.' },
+{ id: 'q72', t: 't11', sit: true, q: 'Равнозначный перекрёсток, слева — трамвай. Кто первым?', img: { scene: { tramTrack: 'EW', cars: [{ id: 'А', color: C1, from: 'S', move: 'straight' }, { id: 'Т', color: '#e0a100', from: 'W', move: 'straight', tram: true }] } }, o: ['А — справа от него никого нет', 'Трамвай'], a: 1, w: ['На равнозначном перекрёстке трамвай имеет преимущество независимо от направления.', 'Верно.'], ex: 'Это исключение из правила «помеха справа».' },
+{ id: 'q73', t: 't11', sit: true, q: 'Регулируемый перекрёсток, обоим зелёный. Кто первым?', img: { scene: { light: { NS: 'green', EW: 'red' }, cars: [{ id: 'А', color: C1, from: 'S', move: 'left', blink: true }, { id: 'Б', color: C2, from: 'N', move: 'right', blink: true }] } }, o: ['А', 'Б'], a: 1, w: ['При повороте налево по зелёному уступите встречным, едущим прямо и направо.', 'Верно.'], ex: '—' },
+{ id: 'q74', t: 't11', sit: true, q: 'Главная дорога поворачивает (с юга на восток). Кто первым?', img: { scene: { main: ['S', 'E'], signs: { S: 'p_main', E: 'p_main', N: 'p_yield', W: 'p_yield' }, cars: [{ id: 'А', color: C1, from: 'S', move: 'straight' }, { id: 'Б', color: C2, from: 'E', move: 'straight' }] } }, o: ['А', 'Б'], a: 1, w: ['А уступает: у него справа Б, оба на главной.', 'Верно.'], ex: 'Оба на главной. Между собой — правило правой руки: для А машина Б справа.' },
+{ id: 'q75', t: 't11', sit: true, q: 'Перед кольцом знак «Уступите дорогу». Кто первым?', img: { scene: { round: true, signs: { S: 'p_yield' }, cars: [{ id: 'А', color: C1, from: 'S', move: 'enter' }, { id: 'Б', color: C2, at: [104, 196, 135] }] } }, o: ['А', 'Б — он уже на кольце'], a: 1, w: ['Знак обязывает А уступить.', 'Верно.'], ex: 'Приоритет на кольце определяют знаки перед въездом.' },
+{ id: 'q76', t: 't11', q: 'Зелёный, но за перекрёстком пробка, и вы встанете поперёк. Можно въезжать?', img: { tl: 'green' }, o: ['Да', 'Нет'], a: 1, w: ['Выезжать на перекрёсток при заторе нельзя.', 'Верно.'], ex: '—' },
+{ id: 'q77', t: 't11', sit: true, q: 'Регулировщик стоит к А левым боком, к Б — грудью; руки в стороны. Кто может ехать?', img: { scene: { reg: true, cars: [{ id: 'А', color: C1, from: 'W', move: 'straight' }, { id: 'Б', color: C2, from: 'S', move: 'straight' }] } }, o: ['А', 'Б', 'Оба'], a: 0, w: ['Верно: со стороны бока — прямо и направо.', 'Со стороны груди — стоп.', 'Нет.'], ex: '—' },
+
+// ---- t12 Пешеходы
+{ id: 'q78', t: 't12', q: 'Пешеход переходит по нерегулируемому переходу. Ваши действия?', img: { sign: 'i_ped' }, o: ['Объехать его сзади', 'Уступить дорогу', 'Подать сигнал'], a: 1, w: ['Нужно уступить.', 'Верно: ПДД РК, гл. 14.', 'Сигнал не даёт права проехать.'], ex: '—' },
+{ id: 'q79', t: 't12', q: 'Автобус стоит на остановке, к его дверям по проезжей части идут пешеходы. Вы:', o: ['Уступаете им', 'Проезжаете, у вас приоритет'], a: 0, w: ['Верно.', 'Нужно уступить идущим к ТС или от него со стороны дверей.'], ex: 'ПДД РК, гл. 14.' },
+{ id: 'q80', t: 't12', q: 'Слепой пешеход с белой тростью переходит дорогу не по переходу. Вы:', o: ['Уступаете ему', 'Продолжаете движение'], a: 0, w: ['Верно.', 'Нужно уступить.'], ex: '—' },
+{ id: 'q81', t: 't12', q: 'Поворачиваете направо по зелёному, по переходу идут пешеходы. Вы:', o: ['Проезжаете, у вас зелёный', 'Уступаете пешеходам'], a: 1, w: ['При повороте уступают пешеходам на дороге, на которую поворачивают.', 'Верно.'], ex: '—' },
+
+// ---- t13 Переезды
+{ id: 'q82', t: 't13', q: 'Где остановиться перед переездом без шлагбаума и стоп-линии, если приближается поезд?', img: { sign: 'w_rail_nogate' }, o: ['Не ближе 5 м до рельса', 'Не ближе 10 м до ближайшего рельса', 'Вплотную к путям'], a: 1, w: ['5 м — от шлагбаума или светофора.', 'Верно.', 'Нельзя.'], ex: '—', chk: true },
+{ id: 'q83', t: 't13', q: 'Шлагбаум начал опускаться. Можно успеть проехать?', img: { sign: 'w_rail_gate' }, o: ['Да, если быстро', 'Нет'], a: 1, w: ['Выезжать на переезд при опускающемся шлагбауме запрещено.', 'Верно.'], ex: '—' },
+{ id: 'q84', t: 't13', q: 'Какая табличка ближе всего к переезду?', img: { sign: 'w_rail_plates', wide: true }, o: ['С тремя полосами', 'С двумя', 'С одной'], a: 2, w: ['Это дальняя.', 'Средняя.', 'Верно.'], ex: '—' },
+{ id: 'q85', t: 't13', q: 'Мигает бело-лунный сигнал на переезде. Это значит:', o: ['Проезд разрешён', 'Проезд запрещён', 'Переезд неисправен'], a: 0, w: ['Верно.', 'Запрещает мигающий красный.', 'Нет.'], ex: '—' },
+{ id: 'q86', t: 't13', q: 'Машина заглохла на переезде. Первое действие?', o: ['Высадить людей и попытаться освободить переезд', 'Ждать эвакуатор в машине', 'Звонить в страховую'], a: 0, w: ['Верно.', 'Опасно.', 'Сначала безопасность.'], ex: 'Если освободить не получается — подать сигнал общей тревоги и выслать людей навстречу поезду.', chk: true },
+
+// ---- t14 Магистрали
+{ id: 'q87', t: 't14', q: 'Что запрещено на автомагистрали?', img: { sign: 'i_motorway' }, o: ['Учебная езда', 'Разворот', 'Движение со скоростью 100 км/ч', 'Задний ход'], a: [0, 1, 3], w: ['Верно.', 'Верно.', 'Нет, это разрешено.', 'Верно.'], ex: 'Также остановка вне специальных площадок, движение пешеходов, велосипедов, мопедов.' },
+{ id: 'q88', t: 't14', q: 'Можно ли остановиться на обочине автомагистрали, чтобы отдохнуть?', o: ['Да', 'Нет, только на специальных площадках'], a: 1, w: ['Запрещено.', 'Верно.'], ex: '—' },
+
+// ---- t15 Приоритет
+{ id: 'q89', t: 't15', q: 'Сзади машина с оранжевым маячком. Нужно уступить?', o: ['Да', 'Нет, он не даёт преимущества'], a: 1, w: ['Оранжевый маячок лишь предупреждает.', 'Верно.'], ex: '—' },
+{ id: 'q90', t: 't15', q: 'Можно ли ехать по полосе для маршрутных ТС?', img: { sign: 'i_bus' }, o: ['Да, если она свободна', 'Нет'], a: 1, w: ['Нельзя.', 'Верно.'], ex: '—' },
+{ id: 'q91', t: 't15', q: 'Скорая с синим маячком без сирены едет сзади. Вы обязаны уступить?', o: ['Да', 'Нет, преимущество — только с маячком и сиреной'], a: 1, w: ['Без сирены преимущества нет (но пропустить вежливо).', 'Верно.'], ex: 'ПДД РК, гл. 6.' },
+
+// ---- t16 Учебная езда, пассажиры, буксировка
+{ id: 'q92', t: 't16', q: 'Расстояние между машинами при буксировке на тросе?', o: ['До 4 м', '4–6 м', '6–8 м'], a: 1, w: ['Это для жёсткой сцепки.', 'Верно.', 'Нет.'], ex: '—', chk: true },
+{ id: 'q93', t: 't16', q: 'Можно ли буксировать на тросе в гололедицу?', o: ['Да', 'Нет'], a: 1, w: ['Запрещено.', 'Верно.'], ex: '—', chk: true },
+{ id: 'q94', t: 't16', q: 'Учебная езда на автомагистрали:', o: ['Разрешена с инструктором', 'Запрещена'], a: 1, w: ['Даже с инструктором нельзя.', 'Верно.'], ex: '—' },
+{ id: 'q95', t: 't16', q: 'Сколько пассажиров можно перевозить в легковой?', o: ['Сколько поместится', 'Не больше числа мест по техпаспорту'], a: 1, w: ['Нет.', 'Верно.'], ex: '—' },
+
+// ---- t17 ДТП
+{ id: 'q96', t: 't17', q: 'На каком расстоянии выставить знак аварийной остановки в городе?', o: ['Не менее 10 м', 'Не менее 15 м', 'Не менее 30 м'], a: 1, w: ['Мало.', 'Верно: ПДД РК, гл. 7.', '30 м — вне населённого пункта.'], ex: '—' },
+{ id: 'q97', t: 't17', q: 'А за городом?', o: ['15 м', '30 м', '50 м'], a: 1, w: ['Это в городе.', 'Верно.', 'Нет.'], ex: '—' },
+{ id: 'q98', t: 't17', q: 'Что сделать сразу после ДТП?', o: ['Остановиться и включить аварийку', 'Убрать машины с дороги и уехать', 'Выставить знак аварийной остановки'], a: [0, 2], w: ['Верно.', 'Нельзя покидать место ДТП и перемещать предметы.', 'Верно.'], ex: 'Затем помощь пострадавшим и вызов служб.', chk: true },
+{ id: 'q99', t: 't17', q: 'Единый номер экстренных служб в Казахстане?', o: ['911', '112', '01'], a: 1, w: ['Это номер в США.', 'Верно.', 'Устаревший номер.'], ex: 'Также 101, 102, 103.' },
+
+// ---- t18 Безопасность
+{ id: 'q100', t: 't18', q: 'Скорость увеличилась вдвое. Тормозной путь вырастет примерно:', o: ['Вдвое', 'Вчетверо', 'Не изменится'], a: 1, w: ['Нет — он растёт пропорционально квадрату скорости.', 'Верно.', 'Нет.'], ex: '—' },
+{ id: 'q101', t: 't18', q: 'Занесло заднюю часть машины вправо. Куда повернуть руль?', o: ['Влево', 'Вправо', 'Резко затормозить'], a: 1, w: ['Это усилит занос.', 'Верно: в сторону заноса.', 'Резкое торможение усилит занос.'], ex: '—' },
+{ id: 'q102', t: 't18', q: 'Вас ослепили фары встречной машины. Ваши действия?', o: ['Включить аварийку, не менять полосу, снизить скорость и остановиться', 'Включить дальний свет в ответ', 'Резко свернуть на обочину'], a: 0, w: ['Верно.', 'Опасно и запрещено.', 'Опасно.'], ex: '—', chk: true },
+{ id: 'q103', t: 't18', q: 'Пострадавший без сознания, но дышит. Как его положить до приезда скорой?', o: ['На спину', 'На бок (устойчивое боковое положение)', 'Посадить'], a: 1, w: ['Может запасть язык.', 'Верно.', 'Опасно.'], ex: '—', chk: true },
+];
+
+{
+/* ===== Состояние и хранение ===== */
+const KEY = 'pddkz.v1';
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const dayDiff = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / 864e5);
+const fresh = () => ({ xp: 0, streak: 0, last: null, best: 0, goal: 20, secs: {}, read: {}, cards: {}, q: {}, mist: {}, ach: {}, exams: [], combo: 0, maxCombo: 0, xpDay: {} });
+let S = fresh(), canSave = true;
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(fresh(), JSON.parse(raw)); } catch (e) { canSave = false; }
+const save = () => { if (!canSave) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { canSave = false; } };
+
+/* ===== Справочники ===== */
+const QBY = {}; for (const q of Q) (QBY[q.t] = QBY[q.t] || []).push(q);
+const QID = Object.fromEntries(Q.map(q => [q.id, q]));
+const CBY = {}; for (const c of CARDS) (CBY[c.topic] = CBY[c.topic] || []).push(c);
+const TID = Object.fromEntries(TOPICS.map(t => [t.id, t]));
+const LEVELS = [[0, 'Новичок'], [100, 'Пешеход'], [250, 'Ученик'], [450, 'Стажёр'], [700, 'Водитель'], [1000, 'Уверенный водитель'], [1400, 'Знаток ПДД'], [1900, 'Мастер дороги'], [2500, 'Эксперт'], [3300, 'Профи ПДД']];
+const level = xp => { let i = 0; while (i + 1 < LEVELS.length && xp >= LEVELS[i + 1][0]) i++; const cur = LEVELS[i][0], nxt = LEVELS[i + 1] ? LEVELS[i + 1][0] : cur + 1000; return { n: i + 1, name: LEVELS[i][1], p: Math.min(1, (xp - cur) / (nxt - cur)), left: nxt - xp }; };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const isMulti = q => Array.isArray(q.a);
+const LET = ['А', 'Б', 'В', 'Г', 'Д', 'Е'];
+
+/* ===== Прогресс ===== */
+const cardKnown = id => (S.cards[id]?.box || 0) >= 2;
+const topicPct = t => {
+  const qs = QBY[t] || [], cs = (CBY[t] || []);
+  const qp = qs.length ? qs.filter(q => S.q[q.id]?.ok).length / qs.length : 1;
+  const cp = cs.length ? cs.filter(c => cardKnown(c.id.replace(/_t\d+$/, ''))).length / cs.length : 1;
+  return Math.round(100 * (0.2 * (S.read[t] ? 1 : 0) + 0.3 * cp + 0.5 * qp));
+};
+const totalPct = () => Math.round(TOPICS.reduce((s, t) => s + topicPct(t.id), 0) / TOPICS.length);
+const touchDay = () => {
+  const d = today();
+  if (S.last !== d) { S.streak = (S.last && dayDiff(S.last, d) === 1) ? S.streak + 1 : 1; S.last = d; S.best = Math.max(S.best, S.streak); }
+};
+const addXP = (n, el) => {
+  S.xp += n; const d = today(); S.xpDay[d] = (S.xpDay[d] || 0) + n; touchDay();
+  if (el) { const r = el.getBoundingClientRect(), f = document.createElement('div'); f.className = 'xpfly'; f.textContent = `+${n} XP`; f.style.left = (r.left + r.width / 2 - 30) + 'px'; f.style.top = (r.top) + 'px'; document.body.appendChild(f); setTimeout(() => f.remove(), 950); }
+  checkAch(); save();
+};
+const confetti = () => {
+  const cols = ['#1d3fa6', '#0f9e9a', '#2f9e5b', '#f7c600', '#e4572e'];
+  for (let i = 0; i < 22; i++) { const c = document.createElement('i'); c.className = 'conf'; c.style.left = (50 + Math.random() * 10 - 5) + 'vw'; c.style.top = '40vh'; c.style.background = cols[i % cols.length]; c.style.setProperty('--dx', (Math.random() * 300 - 150) + 'px'); c.style.setProperty('--dy', (Math.random() * -260 - 40) + 'px'); document.body.appendChild(c); setTimeout(() => c.remove(), 1050); }
+};
+const toast = t => { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); };
+
+/* учёт времени: считаем активные секунды, пока вкладка видима и были действия за последнюю минуту */
+let lastAct = Date.now();
+['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(e => addEventListener(e, () => { lastAct = Date.now(); }, { passive: true }));
+setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - lastAct < 60000) { const d = today(); S.secs[d] = (S.secs[d] || 0) + 10; if (S.secs[d] % 60 === 0) save(); if (S.secs[d] === S.goal * 60) { toast('Дневная цель выполнена!'); confetti(); touchDay(); checkAch(); save(); } } }, 10000);
+const minsToday = () => Math.floor((S.secs[today()] || 0) / 60);
+
+/* ===== Достижения ===== */
+const ACH = [
+  ['first', 'Первый шаг', 'Прочитать первый модуль', 'i_ped', () => Object.keys(S.read).length >= 1],
+  ['xp100', 'Сотня', 'Набрать 100 XP', 'x_speed', () => S.xp >= 100],
+  ['combo10', 'Без ошибок', '10 правильных ответов подряд', 'p_main', () => S.maxCombo >= 10],
+  ['streak3', 'Три дня подряд', 'Серия 3 дня', 'w_light', () => S.best >= 3],
+  ['streak7', 'Неделя', 'Серия 7 дней', 'i_motorway', () => S.best >= 7],
+  ['cards50', 'Знаток знаков', 'Выучить 50 карточек', 'w_other', () => Object.values(S.cards).filter(c => c.box >= 2).length >= 50],
+  ['allread', 'Теория пройдена', 'Прочитать все 18 модулей', 'm_straight', () => Object.keys(S.read).length >= TOPICS.length],
+  ['sit', 'Кто первым?', 'Решить все ситуации на перекрёстках', 'w_equal', () => Q.filter(q => q.sit).every(q => S.q[q.id]?.ok)],
+  ['exam', 'Экзамен сдан', 'Сдать тренировочный экзамен', 'p_stop', () => S.exams.some(e => e.pass)],
+  ['exam40', 'Идеально', '40 из 40 на экзамене', 'm_round', () => S.exams.some(e => e.score === e.total)],
+  ['clean', 'Работа над ошибками', 'Исправить 10 ошибок', 'i_hump', () => (S.fixed || 0) >= 10],
+];
+const checkAch = () => { for (const [id, name, , , ok] of ACH) if (!S.ach[id] && ok()) { S.ach[id] = today(); setTimeout(() => { toast('Достижение: ' + name); confetti(); }, 400); } };
+
+/* ===== Иконки вкладок ===== */
+const IC = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
+  learn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6"/></svg>',
+  cards: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg>',
+  train: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>',
+  exam: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M9 13l2 2 4-4"/></svg>',
+};
+
+/* ===== Рендер изображений вопросов и карточек ===== */
+const imgHTML = im => {
+  if (!im) return '';
+  if (im.sign) return G.sign(im.sign, im.arg).replace('class="sg"', `class="sg${im.wide ? ' wide' : ''}"`);
+  if (im.scene) return G.scene(im.scene);
+  if (im.lanes) return G.lanes(im.lanes);
+  if (im.mark) return G.marking(im.mark);
+  if (im.tl) return G.trafficLight(im.tl);
+  if (im.reg) return G.regulator(im.reg);
+  return '';
+};
+const cardFront = c => c.kind === 'sign' ? G.sign(c.sign) : c.kind === 'mark' ? G.marking(c.mark) : c.kind === 'tl' ? G.trafficLight(c.tl) : c.kind === 'reg' ? G.regulator(c.reg) : `<div class="term">${esc(c.title)}</div>`;
+const baseId = c => c.dup ? 'c_' + c.sign : c.id;
+
+/* ===== Маршрутизация ===== */
+const app = document.getElementById('app');
+const nav = document.getElementById('nav');
+let view = { name: 'home' };
+const TABS = [['home', 'Главная'], ['learn', 'Учёба'], ['cards', 'Карточки'], ['train', 'Тренировка'], ['exam', 'Экзамен']];
+const go = (name, extra = {}) => {
+  if (view.name === 'quiz' && view.mode === 'exam' && !view.done && name !== 'quiz') { if (!view.confirmLeave) { view.confirmLeave = true; toast('Экзамен идёт. Нажмите ещё раз, чтобы выйти без сохранения.'); return; } clearInterval(view.timer); }
+  if (view.timer && name !== 'quiz') clearInterval(view.timer);
+  view = { name, ...extra }; render(); scrollTo(0, 0);
+  if (TABS.some(t => t[0] === name) || name === 'mistakes' || name === 'progress') { try { history.replaceState(null, '', '#' + name); } catch (e) { } }
+};
+const renderNav = () => {
+  const tab = ['learn', 'topic'].includes(view.name) ? 'learn' : ['cards', 'deck'].includes(view.name) ? 'cards' : ['train', 'mistakes'].includes(view.name) || (view.name === 'quiz' && view.mode !== 'exam') ? 'train' : (view.name === 'exam' || (view.name === 'quiz' && view.mode === 'exam')) ? 'exam' : view.name === 'progress' ? 'home' : view.name;
+  nav.innerHTML = TABS.map(([k, t]) => `<button data-go="${k}" class="${tab === k ? 'on' : ''}" aria-label="${t}">${IC[k]}<span>${t}</span></button>`).join('');
+};
+const top = (title, backTo = 'home') => `<div class="top"><button class="back" data-go="${backTo}" aria-label="Назад">‹</button><h2>${title}</h2></div>`;
+
+/* ===== Экраны ===== */
+const V = {};
+V.home = () => {
+  const L = level(S.xp), m = minsToday(), gp = Math.min(1, m / S.goal), tp = totalPct();
+  const nextT = TOPICS.find(t => !S.read[t.id]) || TOPICS.slice().sort((a, b) => topicPct(a.id) - topicPct(b.id))[0];
+  const mc = Object.keys(S.mist).length;
+  const ringC = 2 * Math.PI * 34;
+  return `<div class="wrap">
+  <div class="hero"><div class="signs">${G.sign('p_main')}${G.sign('x_speed', 60)}</div>
+   <div class="small" style="opacity:.85">${new Date().toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
+   <h1>Привет, Айгерим!</h1><p style="opacity:.9;max-width:75%">${S.xp ? 'Продолжим? Ещё немного — и экзамен не страшен.' : 'Начнём с основ. 20 минут в день — и вы готовы к экзамену.'}</p>
+   <div class="lvl"><span class="badge">Ур. ${L.n} · ${L.name}</span><div class="bar" style="flex:1"><i style="width:${L.p * 100}%"></i></div></div>
+   <div class="small" style="opacity:.85;margin-top:6px">До следующего уровня: ${L.left} XP</div></div>
+  <div class="stats"><div class="stat streak"><b>${S.streak}</b><span>дней подряд</span></div><div class="stat xp"><b>${S.xp}</b><span>XP</span></div><div class="stat pct"><b>${tp}%</b><span>ПДД пройдено</span></div></div>
+  <div class="card row" style="gap:16px"><svg class="ring" viewBox="0 0 84 84"><circle cx="42" cy="42" r="34" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="42" cy="42" r="34" fill="none" stroke="var(--teal)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${ringC}" stroke-dashoffset="${ringC * (1 - gp)}" transform="rotate(-90 42 42)"/><text x="42" y="47" text-anchor="middle" font-size="17" font-weight="800" fill="var(--ink)">${m}′</text></svg>
+   <div style="flex:1"><b>Прогресс за день</b><div class="muted small">${m} из ${S.goal} минут · ${S.xpDay[today()] || 0} XP сегодня</div><div class="small muted">${gp >= 1 ? 'Цель выполнена — так держать!' : 'Цель в настройках прогресса.'}</div></div></div>
+  <button class="btn green" data-act="topic" data-id="${nextT.id}">Продолжить обучение: ${esc(nextT.title)}</button>
+  <div class="tiles">
+   <button class="tile" data-go="cards">${G.sign('w_other')}<div><b>Карточки</b><br><span>Знаки, разметка, регулировщик</span></div></button>
+   <button class="tile" data-go="train">${G.sign('w_equal')}<div><b>Тренировка</b><br><span>По темам и «Кто первым?»</span></div></button>
+   <button class="tile" data-go="exam">${G.sign('p_stop')}<div><b>Экзамен</b><br><span>40 вопросов на время</span></div></button>
+   <button class="tile" data-go="mistakes">${G.sign('x_nostop')}<div><b>Мои ошибки</b><br><span>${mc ? mc + ' на повторение' : 'Пока пусто'}</span></div></button>
+   <button class="tile big" data-go="progress">${G.sign('i_parking')}<div><b>Прогресс и достижения</b><br><span>Уровни, слабые темы, цель дня</span></div></button>
+  </div>
+  <p class="small muted" style="margin-top:16px">Работает без интернета после первой загрузки (в установленной версии). ${canSave ? '' : '<b>Сохранение прогресса недоступно в этом окне.</b>'}</p></div>`;
+};
+
+V.learn = () => `<div class="wrap">${top('Обучение по темам')}<p class="muted">18 модулей по ПДД РК. Прочитайте теорию, пролистайте карточки и пройдите тест — процент освоения растёт.</p>
+  ${TOPICS.map((t, i) => { const p = topicPct(t.id); return `<button class="topic" data-act="topic" data-id="${t.id}"><span class="ic">${G.sign(t.icon, t.icon === 'x_speed' ? 60 : undefined)}</span><span class="tx"><span class="mtag">Модуль ${i + 1}${S.read[t.id] ? ' · прочитан' : ''}</span><b>${esc(t.title)}</b><span class="bar"><i style="width:${p}%"></i></span></span><span class="pct">${p}%</span></button>`; }).join('')}</div>`;
+
+V.topic = () => {
+  const t = TID[view.id], i = TOPICS.indexOf(t), nq = (QBY[t.id] || []).length, nc = (CBY[t.id] || []).length;
+  const nx = TOPICS[i + 1];
+  return `<div class="wrap">${top(`Модуль ${i + 1}`, 'learn')}<h1 style="font-size:30px">${esc(t.title)}</h1><p class="muted">${esc(t.sum)}</p>
+  <div class="small muted">Текст модуля — объяснение своими словами. Блоки «Норма ПДД РК» сверены с официальным текстом; пометка «сверьте с ПДД РК» — проверьте по актуальной редакции.</div>
+  ${t.sections.map(s => `<div class="sec card"><h3>${s.h}</h3>${s.html}</div>`).join('')}
+  <div class="grid2" style="margin-top:8px">${nc ? `<button class="btn ghost" data-act="deck" data-topic="${t.id}">Карточки (${nc})</button>` : ''}<button class="btn" data-act="quiz" data-topic="${t.id}" ${nq ? '' : 'disabled'}>Тест (${nq})</button></div>
+  <div style="margin-top:12px">${S.read[t.id] ? (nx ? `<button class="btn teal" data-act="topic" data-id="${nx.id}">Следующий модуль →</button>` : '') : `<button class="btn green" data-act="read" data-id="${t.id}">Я прочитала модуль (+20 XP)</button>`}</div></div>`;
+};
+
+V.cards = () => {
+  const due = CARDS.filter(c => !c.dup && S.cards[c.id] && S.cards[c.id].box < 2).length;
+  const known = CARDS.filter(c => !c.dup && cardKnown(c.id)).length, all = CARDS.filter(c => !c.dup).length;
+  const groups = Object.entries(GROUP_NAMES);
+  return `<div class="wrap">${top('Карточки')}
+  <div class="card"><div class="row"><b style="flex:1">Выучено ${known} из ${all}</b><span class="chip">${Math.round(known / all * 100)}%</span></div><div class="bar" style="margin-top:10px"><i style="width:${known / all * 100}%"></i></div></div>
+  <button class="btn red" data-act="deck" data-mode="due" ${due ? '' : 'disabled'}>Повторить сложные (${due})</button>
+  <h3 style="margin:20px 0 6px">Дорожные знаки</h3>
+  <div class="grid2">${groups.map(([g, n]) => { const cs = CARDS.filter(c => c.kind === 'sign' && !c.dup && c.group === g); const k = cs.filter(c => cardKnown(c.id)).length; const ex = cs[0]; return `<button class="tile" data-act="deck" data-group="${g}">${G.sign(ex.sign, 60)}<div><b>${n}</b><br><span>${k}/${cs.length} выучено</span></div></button>`; }).join('')}</div>
+  <h3 style="margin:20px 0 6px">Другие наборы</h3>
+  <div class="grid2"><button class="tile" data-act="deck" data-topic="t4">${G.sign('x_noovertake')}<div><b>Разметка</b><br><span>${(CBY.t4 || []).length} карточек</span></div></button>
+  <button class="tile" data-act="deck" data-topic="t5">${G.sign('w_light')}<div><b>Светофор и регулировщик</b><br><span>${(CBY.t5 || []).length} карточек</span></div></button>
+  <button class="tile big" data-act="deck" data-mode="terms"><div><b>Правила и цифры</b><br><span>Короткие карточки по всем темам: скорости, расстояния, приоритеты</span></div></button></div></div>`;
+};
+
+V.deck = () => {
+  const d = view; const c = d.list[d.i];
+  if (!c) return `<div class="wrap">${top('Готово', 'cards')}<div class="empty">${G.sign('m_round')}<h2>Набор пройден!</h2><p>Знаю: ${d.yes} · Повторить: ${d.no}</p></div><button class="btn" data-act="deck-again">Пройти ещё раз</button><button class="btn ghost" style="margin-top:10px" data-go="cards">К наборам</button></div>`;
+  const rows = [['Значение', c.m], ['Как применять', c.r], ['Зона действия', c.z], ['Пример', c.e]].filter(([, v]) => v && v !== '—');
+  return `<div class="wrap">${top(esc(d.title), d.back || 'cards')}
+  <div class="row small muted"><span style="flex:1">${d.i + 1} из ${d.list.length}</span><span>Знаю ${d.yes} · Повторить ${d.no}</span></div>
+  <div class="bar" style="margin:8px 0 4px"><i style="width:${d.i / d.list.length * 100}%"></i></div>
+  <div class="deck"><div class="flip ${d.flipped ? 'on' : ''}" data-act="flip" role="button" tabindex="0" aria-label="Перевернуть карточку"><div class="in">
+   <div class="face front">${cardFront(c)}${c.kind !== 'term' ? '' : ''}<div class="hint">${c.kind === 'term' ? 'Вспомните ответ и нажмите' : 'Что это? Нажмите, чтобы перевернуть'}</div></div>
+   <div class="face rear"><span class="mtag">${c.kind === 'sign' ? GROUP_NAMES[c.group] : c.kind === 'mark' ? 'Разметка' : c.kind === 'term' ? esc(TID[c.topic].title) : 'Сигналы'}</span><h3>${esc(c.title)}</h3><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.x && c.x !== '—' ? `<div class="mist"><dt>Типичная ошибка</dt><dd>${esc(c.x)}</dd></div>` : ''}</dl></div>
+  </div></div></div>
+  <div class="grid2" id="deckbtns" style="margin-top:10px">${deckBtns(d.flipped)}</div></div>`;
+};
+const deckBtns = f => f ? `<button class="btn red" data-act="card-no">Повторить</button><button class="btn green" data-act="card-yes">Знаю</button>` : `<button class="btn ghost" data-act="flip" style="grid-column:1/-1">Перевернуть</button>`;
+
+V.train = () => {
+  const sit = Q.filter(q => q.sit).length, mc = Object.keys(S.mist).length;
+  return `<div class="wrap">${top('Тренировка')}
+  <div class="tiles"><button class="tile big" data-act="quiz" data-mode="sit">${G.scene({ cars: [{ id: 'А', color: C1, from: 'S', move: 'straight' }, { id: 'Б', color: C2, from: 'W', move: 'straight' }] }).replace('class="scene"', 'class="scene" style="width:110px;margin:0"')}<div><b>Кто проедет первым?</b><br><span>${sit} ситуаций со схемами</span></div></button>
+  <button class="tile" data-act="quiz" data-mode="mix">${G.sign('w_other')}<div><b>Случайные 10</b><br><span>Из всех тем</span></div></button>
+  <button class="tile" data-act="quiz" data-mode="weak">${G.sign('w_slippery')}<div><b>Слабые темы</b><br><span>10 вопросов</span></div></button>
+  <button class="tile" data-go="mistakes">${G.sign('x_nostop')}<div><b>Мои ошибки</b><br><span>${mc}</span></div></button>
+  <button class="tile" data-act="quiz" data-mode="mist" ${mc ? '' : 'disabled'}>${G.sign('i_hump')}<div><b>Тест по ошибкам</b><br><span>${mc ? 'Исправить' : 'Ошибок нет'}</span></div></button></div>
+  <h3 style="margin:20px 0 6px">По темам</h3>
+  ${TOPICS.map(t => { const qs = QBY[t.id] || []; if (!qs.length) return ''; const ok = qs.filter(q => S.q[q.id]?.ok).length; return `<button class="topic" data-act="quiz" data-topic="${t.id}"><span class="ic">${G.sign(t.icon, t.icon === 'x_speed' ? 60 : undefined)}</span><span class="tx"><b>${esc(t.title)}</b><span class="small muted">${ok}/${qs.length} решено верно</span></span></button>`; }).join('')}
+  <p class="small muted">Все вопросы — тренировочные: составлены по ПДД РК для этого приложения и не являются официальным банком СпецЦОНа.</p></div>`;
+};
+
+V.exam = () => {
+  const last = S.exams.slice(-5).reverse();
+  return `<div class="wrap">${top('Экзамен ПДД РК')}
+  <div class="card"><div class="row" style="gap:14px">${G.sign('p_stop')}<div style="flex:1"><b>Тренировочный экзамен</b><div class="muted small">40 вопросов · 40 минут · проходной — 32 верных · без подсказок</div></div></div>
+  <p class="small muted">Формат взят из открытых описаний экзамена в СпецЦОНе — сверьте его перед экзаменом. Вопросы тренировочные, не из официального банка.</p></div>
+  <button class="btn" data-act="exam-start">Начать экзамен</button>
+  ${last.length ? `<h3 style="margin:20px 0 6px">Последние попытки</h3>${last.map(e => `<div class="weak"><b>${e.date}</b><span class="${e.pass ? 'pass' : 'fail'}" style="font-weight:800">${e.score}/${e.total}</span></div>`).join('')}` : ''}</div>`;
+};
+
+V.mistakes = () => {
+  const ids = Object.keys(S.mist).filter(id => QID[id]);
+  return `<div class="wrap">${top('Мои ошибки', 'train')}
+  ${ids.length ? `<button class="btn red" data-act="quiz" data-mode="mist">Тест только по ошибкам (${ids.length})</button>` : ''}
+  ${ids.length ? ids.map(id => { const q = QID[id], m = S.mist[id]; const corr = isMulti(q) ? q.a.map(i => q.o[i]).join('; ') : q.o[q.a]; const my = (m.my || []).map(i => q.o[i]).join('; ') || '—'; return `<details class="card mistake"><summary>${esc(q.q)}</summary>${q.img ? `<div class="qimg">${imgHTML(q.img)}</div>` : ''}<p><b class="fail">Ваш ответ:</b> ${esc(my)}</p><p><b class="pass">Правильно:</b> ${esc(corr)}</p><p class="muted">${esc(q.ex)}</p><button class="btn ghost" data-act="quiz" data-one="${id}">Повторить вопрос</button></details>`; }).join('') : `<div class="empty">${G.sign('m_round')}<h2>Ошибок нет</h2><p>Сюда автоматически попадают вопросы, на которые вы ответили неверно.</p></div>`}</div>`;
+};
+
+V.progress = () => {
+  const L = level(S.xp);
+  const weak = TOPICS.map(t => [t, topicPct(t.id)]).sort((a, b) => a[1] - b[1]).slice(0, 6);
+  return `<div class="wrap">${top('Прогресс')}
+  <div class="card"><div class="row"><b style="flex:1">Уровень ${L.n} · ${L.name}</b><span class="chip">${S.xp} XP</span></div><div class="bar" style="margin-top:10px"><i style="width:${L.p * 100}%"></i></div>
+  <div class="small muted" style="margin-top:6px">Серия: ${S.streak} дн. · лучшая: ${S.best} дн. · освоено ПДД: ${totalPct()}%</div></div>
+  <div class="card"><b>Дневная цель</b><div class="seg" style="margin-top:10px">${[10, 20, 30, 45].map(g => `<button class="${S.goal === g ? 'on' : ''}" data-act="goal" data-g="${g}">${g} мин</button>`).join('')}</div></div>
+  <div class="card"><b>Слабые темы</b>${weak.map(([t, p]) => `<div class="weak"><b>${esc(t.title)}</b><span class="pct" style="color:${p < 40 ? 'var(--red)' : p < 70 ? 'var(--amber)' : 'var(--green)'}">${p}%</span><button class="chip" data-act="quiz" data-topic="${t.id}">Тест</button></div>`).join('')}</div>
+  <h3 style="margin:20px 0 8px">Достижения</h3>
+  <div class="ach">${ACH.map(([id, n, d, ic]) => `<div class="${S.ach[id] ? '' : 'off'}">${G.sign(ic, ic === 'x_speed' ? 100 : undefined)}<b>${n}</b><span class="muted">${d}</span></div>`).join('')}</div>
+  <details class="card" style="margin-top:16px"><summary>О приложении и источниках</summary><p class="small">Материалы основаны на Правилах дорожного движения РК (приказ МВД РК от 30.06.2023 № 534 с изменениями, в т.ч. от 27.04.2026 № 305). Скорости — п. 73–75; знак аварийной остановки — гл. 7; спецсигналы — гл. 6; стоянка у переезда — гл. 12; перевозка детей — гл. 22. Тексты модулей — пересказ, а не официальная формулировка. Пометка «сверьте с ПДД РК» стоит там, где пересказ не сверен с актуальной редакцией. Вопросы — тренировочные, не официальный банк. Формат экзамена (40/40/32) — по открытым описаниям, сверьте в СпецЦОНе.</p><p class="small">Все изображения нарисованы в приложении (SVG), внешних запросов нет.</p></details>
+  <button class="btn ghost" style="margin-top:10px" data-act="reset">Сбросить прогресс</button></div>`;
+};
+
+/* ===== Тест / экзамен ===== */
+const startQuiz = (list, mode, title, back) => {
+  if (!list.length) { toast('Нет вопросов для этого режима'); return; }
+  const v = { mode, title, back, list: list.map(q => ({ q, order: shuffle(q.o.map((_, i) => i)) })), i: 0, sel: [], answered: false, score: 0, answers: [] };
+  if (mode === 'exam') { v.end = Date.now() + 40 * 60 * 1000; }
+  go('quiz', v);
+  if (mode === 'exam') view.timer = setInterval(() => { const el = document.getElementById('timer'); const left = view.end - Date.now(); if (left <= 0) { clearInterval(view.timer); finishExam(true); return; } if (el) el.textContent = fmt(left); }, 1000);
+};
+const fmt = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+V.quiz = () => {
+  const v = view;
+  if (v.done) return quizResult();
+  const it = v.list[v.i], q = it.q, ex = v.mode === 'exam', multi = isMulti(q);
+  const corr = multi ? q.a : [q.a];
+  const opts = it.order.map((oi, k) => {
+    let cls = 'opt';
+    if (v.answered && !ex) { if (corr.includes(oi)) cls += ' ok'; else if (v.sel.includes(oi)) cls += ' bad'; }
+    else if (v.sel.includes(oi)) cls += ' sel';
+    const why = v.answered && !ex && q.w && q.w[oi] ? `<span class="why">${esc(q.w[oi])}</span>` : '';
+    return `<button class="${cls}" data-act="pick" data-o="${oi}" ${v.answered ? 'disabled' : ''}><span class="k">${LET[k]}</span><span>${esc(q.o[oi])}${why}</span></button>`;
+  }).join('');
+  let fb = '';
+  if (v.answered && !ex) {
+    const ok = v.lastOk;
+    fb = `<div class="fb ${ok ? 'ok' : 'bad'}"><b class="t">${ok ? 'Верно!' : 'Неверно'}</b><p>${esc(q.ex)}</p>${q.chk ? '<span class="chk">норму сверьте с ПДД РК</span>' : ''}</div>`;
+  }
+  const canCheck = v.sel.length > 0;
+  const btn = v.answered ? `<button class="btn ${v.lastOk ? 'green' : ''}" data-act="next">${v.i + 1 < v.list.length ? 'Дальше' : 'Результат'}</button>` : (multi || ex) ? `<button class="btn" data-act="check" ${canCheck ? '' : 'disabled'}>${ex ? (v.i + 1 < v.list.length ? 'Ответить' : 'Завершить') : 'Проверить'}</button>` : '';
+  return `<div class="wrap">${top(esc(v.title), v.back || 'train')}
+  <div class="qhead"><span class="small muted">${v.i + 1}/${v.list.length}</span><div class="bar"><i style="width:${v.i / v.list.length * 100}%"></i></div>${ex ? `<span class="timer" id="timer">${fmt(v.end - Date.now())}</span>` : ''}</div>
+  ${!ex ? `<span class="mtag">${esc(TID[q.t].title)}${q.sit ? ' · ситуация' : ''}</span>` : ''}
+  <div class="qtext">${esc(q.q)}</div>${multi ? '<div class="small muted">Несколько правильных ответов</div>' : ''}
+  ${q.img ? `<div class="qimg">${imgHTML(q.img)}</div>` : ''}
+  <div class="opts">${opts}</div>${fb}<div class="sticky">${btn}</div></div>`;
+};
+const grade = () => {
+  const v = view, it = v.list[v.i], q = it.q, corr = isMulti(q) ? q.a.slice().sort() : [q.a];
+  const ok = v.sel.length === corr.length && v.sel.slice().sort().every((x, k) => x === corr[k]);
+  v.answered = true; v.lastOk = ok; v.answers.push({ id: q.id, my: v.sel.slice(), ok });
+  const r = S.q[q.id] = S.q[q.id] || { ok: 0, bad: 0 };
+  if (ok) { v.score++; r.ok++; S.combo++; S.maxCombo = Math.max(S.maxCombo, S.combo); if (S.mist[q.id]) { delete S.mist[q.id]; S.fixed = (S.fixed || 0) + 1; } }
+  else { r.bad++; S.combo = 0; S.mist[q.id] = { my: v.sel.slice(), t: today() }; }
+  touchDay();
+  return ok;
+};
+const finishExam = timeout => { const v = view; while (v.answers.length < v.list.length) { const q = v.list[v.answers.length].q; v.answers.push({ id: q.id, my: [], ok: false }); S.mist[q.id] = { my: [], t: today() }; } v.done = true; v.timeout = timeout; clearInterval(v.timer); const pass = v.score >= 32; S.exams.push({ date: today(), score: v.score, total: v.list.length, pass }); addXP(v.score * 5); if (pass) confetti(); save(); render(); scrollTo(0, 0); };
+const quizResult = () => {
+  const v = view, total = v.list.length, ex = v.mode === 'exam', pass = ex ? v.score >= 32 : v.score / total >= .8;
+  const wrong = v.answers.filter(a => !a.ok);
+  return `<div class="wrap">${top(esc(v.title), v.back || 'train')}<div class="card result">${G.sign(pass ? 'm_straight' : 'w_other')}
+  <div class="big ${pass ? 'pass' : 'fail'}">${v.score}/${total}</div><h2>${ex ? (pass ? 'Экзамен сдан' : 'Экзамен не сдан') : (pass ? 'Отлично!' : 'Есть над чем поработать')}</h2>
+  <p class="muted">Верно: ${v.score} · Неверно: ${total - v.score}${v.timeout ? ' · время вышло' : ''}${ex ? ' · проходной балл 32' : ''}</p></div>
+  ${wrong.length ? `<h3 style="margin:16px 0 6px">Разбор ошибок</h3>${wrong.map(a => { const q = QID[a.id]; const corr = isMulti(q) ? q.a.map(i => q.o[i]).join('; ') : q.o[q.a]; return `<details class="card mistake"><summary>${esc(q.q)}</summary>${q.img ? `<div class="qimg">${imgHTML(q.img)}</div>` : ''}<p><b class="fail">Ваш ответ:</b> ${esc(a.my.map(i => q.o[i]).join('; ') || 'нет ответа')}</p><p><b class="pass">Правильно:</b> ${esc(corr)}</p><p class="muted">${esc(q.ex)}</p>${q.o.map((o, i) => q.w && q.w[i] ? `<div class="small">• <b>${esc(o)}</b> — ${esc(q.w[i])}</div>` : '').join('')}</details>`; }).join('')}` : ''}
+  <div class="grid2" style="margin-top:12px"><button class="btn ghost" data-go="${v.back || 'train'}">Назад</button>${wrong.length ? `<button class="btn red" data-act="quiz" data-mode="mist">По ошибкам</button>` : `<button class="btn" data-go="home">На главную</button>`}</div></div>`;
+};
+
+/* ===== Колоды карточек ===== */
+const startDeck = (list, title, back) => { if (!list.length) { toast('Пусто'); return; } go('deck', { list: shuffle(list), i: 0, flipped: false, yes: 0, no: 0, title, back, src: list }); };
+
+/* ===== Обработчик действий ===== */
+addEventListener('click', e => {
+  const g = e.target.closest('[data-go]'); if (g) { go(g.dataset.go); return; }
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  const d = a.dataset, act = d.act;
+  if (act === 'topic') return go('topic', { id: d.id });
+  if (act === 'read') { if (!S.read[d.id]) { S.read[d.id] = today(); addXP(20, a); confetti(); } render(); return; }
+  if (act === 'deck') {
+    if (d.topic) return startDeck(CBY[d.topic] || [], TID[d.topic].title, view.name === 'topic' ? 'learn' : 'cards');
+    if (d.group) return startDeck(CARDS.filter(c => c.kind === 'sign' && !c.dup && c.group === d.group), GROUP_NAMES[d.group], 'cards');
+    if (d.mode === 'due') return startDeck(CARDS.filter(c => !c.dup && S.cards[c.id] && S.cards[c.id].box < 2), 'Повторение', 'cards');
+    if (d.mode === 'terms') return startDeck(CARDS.filter(c => c.kind === 'term'), 'Правила и цифры', 'cards');
+  }
+  if (act === 'deck-again') return startDeck(view.src, view.title, view.back);
+  if (act === 'flip') { view.flipped = !view.flipped; document.querySelector('.flip')?.classList.toggle('on', view.flipped); const b = document.getElementById('deckbtns'); if (b) b.innerHTML = deckBtns(view.flipped); return; }
+  if (act === 'card-yes' || act === 'card-no') {
+    const c = view.list[view.i], id = baseId(c), st = S.cards[id] = S.cards[id] || { box: 0 };
+    if (act === 'card-yes') { st.box = Math.min(4, st.box + 1); view.yes++; addXP(2, a); } else { st.box = 0; view.no++; touchDay(); save(); }
+    view.i++; view.flipped = false; render(); return;
+  }
+  if (act === 'quiz') {
+    if (d.one) return startQuiz([QID[d.one]], 'one', 'Повтор вопроса', 'mistakes');
+    if (d.topic) return startQuiz(shuffle(QBY[d.topic] || []), 'topic', TID[d.topic].title, view.name === 'topic' ? 'learn' : 'train');
+    if (d.mode === 'sit') return startQuiz(shuffle(Q.filter(q => q.sit)), 'sit', 'Кто проедет первым?', 'train');
+    if (d.mode === 'mix') return startQuiz(shuffle(Q).slice(0, 10), 'mix', 'Случайные 10', 'train');
+    if (d.mode === 'mist') return startQuiz(shuffle(Object.keys(S.mist).map(id => QID[id]).filter(Boolean)), 'mist', 'По ошибкам', 'mistakes');
+    if (d.mode === 'weak') { const ws = TOPICS.map(t => t.id).sort((x, y) => topicPct(x) - topicPct(y)).slice(0, 4); return startQuiz(shuffle(Q.filter(q => ws.includes(q.t))).slice(0, 10), 'weak', 'Слабые темы', 'train'); }
+  }
+  if (act === 'exam-start') return startQuiz(shuffle(Q).slice(0, 40), 'exam', 'Экзамен', 'exam');
+  if (act === 'pick') {
+    const v = view, q = v.list[v.i].q, oi = +d.o;
+    if (isMulti(q)) { v.sel = v.sel.includes(oi) ? v.sel.filter(x => x !== oi) : [...v.sel, oi]; render(); return; }
+    if (v.mode === 'exam') { v.sel = [oi]; render(); return; }
+    v.sel = [oi]; const ok = grade(); if (ok) { addXP(10, a); confetti(); } else save(); render(); return;
+  }
+  if (act === 'check') {
+    const v = view; const ok = grade();
+    if (v.mode === 'exam') { save(); if (v.i + 1 < v.list.length) { v.i++; v.sel = []; v.answered = false; render(); scrollTo(0, 0); } else finishExam(false); return; }
+    if (ok) { addXP(10, a); confetti(); } else save(); render(); return;
+  }
+  if (act === 'next') { const v = view; if (v.i + 1 < v.list.length) { v.i++; v.sel = []; v.answered = false; render(); scrollTo(0, 0); } else { v.done = true; if (v.score === v.list.length && v.list.length >= 5) addXP(20); render(); scrollTo(0, 0); } return; }
+  if (act === 'goal') { S.goal = +d.g; save(); render(); return; }
+  if (act === 'reset') { if (a.dataset.sure) { S = fresh(); save(); toast('Прогресс сброшен'); go('home'); } else { a.dataset.sure = '1'; a.textContent = 'Нажмите ещё раз для сброса'; a.classList.add('red'); } return; }
+});
+addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('flip')) { e.preventDefault(); e.target.click(); } });
+
+function render() { app.innerHTML = (V[view.name] || V.home)(); renderNav(); }
+const start = (location.hash || '').slice(1);
+view = { name: ['home', 'learn', 'cards', 'train', 'exam', 'mistakes', 'progress'].includes(start) ? start : 'home' };
+render();
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== view.name && V[h] && !['topic', 'deck', 'quiz'].includes(h)) go(h); });
+
+/* ===== Офлайн (PWA): работает, когда приложение открыто с собственного адреса; в песочнице просто пропускается ===== */
+try { if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => { }); } catch (e) { }
+}
+
+</script>
+</body>
+</html>
